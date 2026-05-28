@@ -1,0 +1,1471 @@
+emp_id,age,gender,department,job_role,education_level,marital_status,years_at_company,years_in_role,total_working_years,monthly_income,job_satisfaction,work_life_balance,environment_satisfaction,overtime,distance_from_home,num_companies_worked,training_last_year,performance_rating,attrition
+1000,56,Female,Research & Development,Healthcare Representative,1,Married,22,18,36,159,4,1,1,No,9,3,2,3,Yes
+1001,38,Male,Research & Development,Laboratory Technician,4,Single,10,9,17,124,3,3,4,No,21,1,0,3,No
+1002,38,Male,Research & Development,Manufacturing Director,1,Married,16,3,21,185,4,3,2,No,15,2,5,3,No
+1003,46,Female,Research & Development,Laboratory Technician,5,Single,4,1,18,116,2,4,4,No,28,7,3,4,No
+1004,43,Male,Research & Development,Healthcare Representative,3,Married,2,2,12,30,3,2,3,Yes,10,6,3,3,No
+1005,42,Female,Sales,Sales Representative,5,Single,11,5,24,84,1,1,2,Yes,12,0,4,3,Yes
+1006,58,Male,Research & Development,Manager,1,Divorced,24,4,41,182,4,3,2,Yes,5,6,4,3,No
+1007,27,Female,Research & Development,Manager,3,Single,2,2,5,148,1,4,4,No,23,8,0,3,No
+1008,46,Female,Human Resources,Human Resources,5,Married,21,7,25,97,1,3,2,No,26,7,5,3,No
+1009,31,Male,Human Resources,Manager,3,Married,0,0,11,123,4,3,4,Yes,25,9,3,3,No
+1010,26,Male,Sales,Sales Executive,1,Divorced,8,2,8,85,1,1,2,No,11,4,1,3,No
+1011,56,Female,Research & Development,Manufacturing Director,5,Single,34,8,36,158,3,3,3,No,28,1,3,4,No
+1012,52,Male,Sales,Manager,4,Single,23,4,29,141,2,3,1,No,19,2,2,3,No
+1013,50,Male,Sales,Manager,2,Married,19,8,28,183,2,1,3,No,11,0,1,3,No
+1014,50,Female,Research & Development,Research Scientist,5,Divorced,23,12,26,166,4,3,4,No,4,0,1,3,No
+1015,48,Female,Sales,Sales Executive,3,Single,7,3,14,190,1,4,3,Yes,9,5,6,3,Yes
+1016,46,Female,Research & Development,Manager,5,Single,6,5,19,129,1,1,4,Yes,17,3,5,3,No
+1017,23,Female,Research & Development,Laboratory Technician,1,Single,4,2,5,74,2,3,4,No,9,3,4,3,No
+1018,46,Female,Sales,Sales Representative,3,Single,1,1,11,133,4,4,3,No,24,0,3,3,No
+1019,45,Male,Research & Development,Healthcare Representative,4,Single,26,5,27,181,2,1,2,No,29,6,5,3,Yes
+1020,41,Female,Research & Development,Healthcare Representative,4,Single,7,4,9,58,3,1,1,No,10,0,1,3,Yes
+1021,54,Female,Sales,Manager,2,Single,4,0,18,135,1,3,4,Yes,25,1,6,3,No
+1022,22,Male,Research & Development,Manager,2,Married,3,2,5,150,1,4,3,No,24,1,1,3,No
+1023,45,Female,Research & Development,Laboratory Technician,4,Divorced,25,20,28,120,1,4,1,No,14,0,5,3,No
+1024,25,Male,Research & Development,Research Scientist,3,Divorced,6,0,7,156,3,4,2,No,21,5,0,3,No
+1025,51,Female,Research & Development,Laboratory Technician,1,Single,12,4,28,25,4,2,4,No,24,9,5,4,No
+1026,21,Female,Sales,Sales Representative,5,Divorced,2,0,4,197,1,1,1,No,6,2,5,3,No
+1027,24,Female,Research & Development,Healthcare Representative,3,Divorced,0,0,7,39,2,2,2,No,8,6,1,3,Yes
+1028,23,Male,Sales,Sales Representative,5,Married,2,0,6,25,4,3,4,Yes,4,2,1,3,No
+1029,48,Male,Research & Development,Manager,5,Single,19,10,31,106,3,4,2,No,6,9,6,3,No
+1030,26,Male,Human Resources,Manager,5,Single,6,0,9,111,2,2,3,Yes,27,4,5,3,Yes
+1031,60,Male,Research & Development,Manufacturing Director,4,Married,31,25,33,170,3,2,4,No,29,3,6,3,No
+1032,58,Female,Sales,Manager,1,Divorced,24,7,32,47,2,3,2,No,3,7,5,4,No
+1033,27,Male,Research & Development,Healthcare Representative,4,Married,4,0,4,20,3,1,4,No,14,7,5,3,Yes
+1034,38,Male,Human Resources,Manager,3,Divorced,9,5,17,93,1,3,3,No,16,0,6,3,Yes
+1035,50,Male,Research & Development,Manager,5,Married,2,2,24,162,3,2,1,Yes,9,1,3,3,Yes
+1036,44,Male,Research & Development,Manufacturing Director,1,Married,1,1,12,167,2,3,3,No,19,4,0,3,No
+1037,24,Male,Sales,Manager,3,Married,5,5,7,164,2,2,4,No,28,2,4,3,No
+1038,47,Male,Research & Development,Healthcare Representative,3,Married,7,7,14,125,2,2,1,No,6,4,6,3,No
+1039,30,Male,Human Resources,Human Resources,3,Divorced,11,2,11,173,2,2,2,No,10,5,3,3,No
+1040,53,Male,Research & Development,Laboratory Technician,2,Single,16,3,26,168,1,2,4,No,23,7,5,3,No
+1041,43,Male,Research & Development,Healthcare Representative,2,Married,21,19,22,108,2,1,1,No,17,2,3,3,No
+1042,26,Male,Research & Development,Research Scientist,5,Married,0,1,8,193,2,2,4,Yes,9,1,1,3,Yes
+1043,34,Male,Research & Development,Research Scientist,4,Single,8,8,12,158,4,2,3,No,24,0,3,3,No
+1044,45,Male,Research & Development,Laboratory Technician,1,Single,13,2,28,44,4,1,2,Yes,6,4,5,3,No
+1045,19,Female,Sales,Sales Executive,3,Single,0,1,2,157,4,3,1,No,5,2,6,3,No
+1046,46,Male,Sales,Sales Executive,2,Single,28,9,29,128,2,4,4,No,7,8,4,4,No
+1047,50,Male,Research & Development,Manufacturing Director,4,Single,21,8,30,162,3,2,3,No,26,2,4,3,No
+1048,50,Male,Research & Development,Manufacturing Director,3,Single,3,3,16,80,3,1,2,Yes,4,8,5,4,Yes
+1049,33,Male,Research & Development,Healthcare Representative,4,Single,0,1,15,36,4,4,1,Yes,2,7,1,3,No
+1050,53,Male,Sales,Sales Executive,1,Married,18,5,33,41,4,3,2,No,2,6,6,3,No
+1051,48,Female,Research & Development,Laboratory Technician,4,Married,26,3,28,185,2,3,4,No,6,1,0,4,No
+1052,26,Male,Research & Development,Laboratory Technician,4,Single,8,2,9,151,2,2,4,No,14,2,4,3,No
+1053,52,Male,Sales,Sales Executive,2,Single,16,6,18,101,1,2,3,No,19,8,6,3,No
+1054,20,Male,Research & Development,Laboratory Technician,3,Single,2,2,2,127,2,4,4,Yes,26,2,2,3,No
+1055,50,Male,Research & Development,Manufacturing Director,1,Divorced,31,18,32,195,2,2,1,No,1,5,4,3,Yes
+1056,50,Male,Research & Development,Healthcare Representative,1,Married,25,4,32,126,1,4,4,Yes,16,8,4,3,No
+1057,31,Male,Research & Development,Research Scientist,4,Divorced,5,4,14,94,2,4,2,No,12,6,0,3,No
+1058,54,Female,Sales,Sales Representative,5,Single,6,0,11,183,3,1,3,Yes,10,4,6,3,No
+1059,47,Male,Research & Development,Manager,1,Divorced,4,1,4,178,2,3,4,No,24,4,6,3,No
+1060,46,Male,Research & Development,Healthcare Representative,5,Married,7,1,12,111,2,1,2,Yes,5,3,2,3,Yes
+1061,29,Female,Sales,Sales Representative,4,Divorced,3,1,6,165,4,4,2,No,13,0,5,3,No
+1062,36,Male,Sales,Manager,2,Married,5,5,8,128,4,4,3,No,5,1,1,3,No
+1063,53,Male,Sales,Manager,4,Married,11,10,25,28,4,4,1,No,11,4,5,3,Yes
+1064,24,Male,Human Resources,Manager,2,Divorced,6,3,6,166,2,2,3,No,23,9,4,4,No
+1065,50,Male,Research & Development,Laboratory Technician,2,Single,12,10,28,59,4,1,2,No,7,0,3,3,No
+1066,27,Male,Research & Development,Manager,2,Single,5,3,6,62,3,2,2,No,9,1,6,3,No
+1067,39,Female,Sales,Manager,2,Married,13,10,14,138,1,3,2,No,28,2,4,3,No
+1068,26,Female,Human Resources,Human Resources,3,Single,6,6,9,65,4,1,1,Yes,29,5,6,3,No
+1069,43,Male,Sales,Sales Representative,1,Single,8,4,8,188,1,2,1,No,5,2,6,3,No
+1070,48,Male,Sales,Sales Representative,5,Single,27,8,31,21,3,1,2,No,28,2,6,3,No
+1071,26,Female,Research & Development,Research Scientist,2,Married,0,0,5,67,1,3,4,No,16,6,4,3,Yes
+1072,43,Female,Sales,Sales Executive,2,Single,19,1,22,191,3,4,4,No,19,6,5,3,Yes
+1073,45,Male,Research & Development,Manufacturing Director,2,Single,4,1,16,143,1,1,4,No,25,3,0,3,No
+1074,48,Female,Sales,Sales Executive,3,Single,21,11,23,110,3,4,4,No,27,0,2,3,No
+1075,46,Male,Sales,Manager,5,Married,14,10,27,40,3,3,2,No,11,8,4,3,No
+1076,27,Female,Research & Development,Research Scientist,2,Single,4,2,6,167,2,1,2,Yes,21,4,1,3,Yes
+1077,49,Male,Sales,Sales Representative,2,Divorced,0,0,31,158,3,3,2,No,29,9,3,3,No
+1078,30,Female,Research & Development,Healthcare Representative,3,Divorced,7,0,11,164,3,2,4,No,21,5,3,3,No
+1079,40,Female,Sales,Sales Representative,5,Divorced,5,4,8,96,3,1,1,No,2,1,6,3,No
+1080,55,Male,Research & Development,Laboratory Technician,2,Divorced,2,0,35,131,2,3,3,No,6,9,5,3,No
+1081,49,Female,Sales,Sales Executive,3,Single,4,3,15,194,1,4,3,No,4,9,3,4,No
+1082,48,Female,Sales,Sales Representative,5,Single,12,1,12,75,3,4,2,No,12,9,1,3,No
+1083,42,Male,Human Resources,Human Resources,3,Single,0,1,21,142,1,2,1,Yes,16,5,5,3,No
+1084,41,Male,Sales,Sales Executive,4,Married,1,1,13,133,2,2,4,No,26,7,5,4,No
+1085,51,Male,Research & Development,Laboratory Technician,4,Divorced,14,9,23,164,2,4,4,Yes,24,1,3,3,No
+1086,31,Female,Human Resources,Manager,3,Single,11,7,14,145,4,2,3,No,28,4,2,3,Yes
+1087,40,Male,Sales,Sales Executive,5,Single,8,7,13,137,2,4,3,No,19,0,6,3,No
+1088,46,Male,Research & Development,Healthcare Representative,2,Married,8,6,12,72,2,4,4,No,9,1,5,3,Yes
+1089,49,Female,Research & Development,Manager,5,Single,23,7,31,40,4,3,1,No,7,2,4,4,No
+1090,55,Male,Research & Development,Research Scientist,3,Divorced,17,11,37,30,1,3,4,Yes,6,0,3,3,Yes
+1091,30,Male,Research & Development,Research Scientist,2,Divorced,7,6,11,90,3,4,4,No,23,5,0,3,Yes
+1092,43,Female,Research & Development,Manager,1,Married,10,7,21,125,1,4,3,No,10,8,0,4,No
+1093,20,Male,Sales,Sales Representative,4,Divorced,0,0,0,70,4,4,2,No,3,4,6,4,No
+1094,23,Male,Sales,Sales Executive,1,Divorced,1,1,4,179,3,2,2,No,4,8,1,3,No
+1095,52,Male,Research & Development,Research Scientist,2,Married,34,4,35,194,1,4,3,No,5,0,0,3,No
+1096,48,Male,Sales,Sales Executive,2,Divorced,1,0,11,72,4,4,2,No,26,7,3,3,No
+1097,44,Female,Human Resources,Human Resources,2,Single,26,18,26,101,3,3,4,No,28,7,6,3,Yes
+1098,58,Male,Research & Development,Manufacturing Director,1,Single,32,30,34,71,2,4,4,No,27,0,5,3,No
+1099,48,Female,Research & Development,Manufacturing Director,1,Married,22,19,28,28,1,4,1,No,11,6,0,3,No
+1100,23,Male,Research & Development,Manufacturing Director,4,Divorced,5,4,5,115,3,1,4,Yes,28,7,6,3,No
+1101,50,Female,Research & Development,Laboratory Technician,3,Divorced,32,16,33,95,1,2,4,Yes,12,6,2,3,No
+1102,35,Male,Research & Development,Manager,3,Divorced,13,4,15,85,1,2,4,Yes,9,8,0,3,Yes
+1103,55,Female,Human Resources,Human Resources,5,Married,13,3,33,53,3,3,2,No,23,1,4,4,Yes
+1104,48,Female,Sales,Manager,1,Married,7,6,12,67,2,3,2,Yes,20,3,0,3,Yes
+1105,52,Female,Research & Development,Healthcare Representative,4,Married,20,5,21,49,3,1,2,Yes,24,1,3,3,No
+1106,56,Male,Human Resources,Manager,2,Married,0,0,25,30,1,4,2,No,8,6,0,3,Yes
+1107,22,Male,Research & Development,Healthcare Representative,3,Single,3,0,4,79,2,3,3,No,11,2,0,3,Yes
+1108,33,Male,Research & Development,Healthcare Representative,3,Single,0,0,3,38,2,3,3,No,4,3,6,3,Yes
+1109,38,Female,Human Resources,Human Resources,3,Married,7,7,9,158,4,3,1,No,11,9,2,3,No
+1110,44,Male,Human Resources,Human Resources,4,Divorced,6,4,27,176,3,4,4,No,22,3,1,3,No
+1111,35,Male,Research & Development,Laboratory Technician,4,Married,7,5,15,188,4,1,1,No,13,7,1,3,No
+1112,28,Male,Research & Development,Healthcare Representative,5,Married,1,1,2,164,3,4,1,No,28,7,3,3,No
+1113,46,Male,Sales,Manager,1,Married,19,9,28,72,3,3,2,No,25,4,4,3,No
+1114,27,Female,Human Resources,Human Resources,4,Married,1,1,8,111,3,1,1,No,12,7,4,3,Yes
+1115,50,Female,Research & Development,Manager,2,Single,6,0,33,97,2,1,2,No,12,8,5,3,Yes
+1116,26,Male,Research & Development,Manufacturing Director,4,Married,4,4,6,39,4,1,3,No,11,1,6,3,No
+1117,60,Male,Sales,Sales Representative,4,Married,38,26,39,179,2,3,1,Yes,22,4,5,3,No
+1118,37,Male,Research & Development,Research Scientist,2,Single,4,0,14,141,1,4,3,Yes,24,2,3,3,No
+1119,20,Female,Research & Development,Manufacturing Director,2,Single,2,2,2,62,2,4,2,No,4,3,3,3,No
+1120,49,Female,Research & Development,Laboratory Technician,1,Single,27,19,27,38,1,1,2,Yes,9,2,1,4,No
+1121,35,Male,Research & Development,Manufacturing Director,2,Single,6,4,17,175,2,4,3,No,9,8,4,4,Yes
+1122,33,Female,Sales,Sales Representative,3,Single,2,1,14,163,3,3,3,No,2,9,3,3,No
+1123,29,Male,Research & Development,Manager,2,Married,0,1,10,194,1,3,1,Yes,21,3,0,3,Yes
+1124,40,Female,Research & Development,Laboratory Technician,4,Single,10,3,11,99,4,2,3,Yes,16,8,5,3,No
+1125,60,Male,Research & Development,Laboratory Technician,3,Married,32,21,41,132,4,4,2,No,1,7,5,3,No
+1126,34,Female,Sales,Sales Representative,5,Married,12,3,12,103,3,4,3,No,28,0,2,3,No
+1127,34,Female,Sales,Manager,2,Married,5,2,12,100,2,3,3,Yes,9,5,1,4,No
+1128,40,Male,Research & Development,Healthcare Representative,5,Single,19,8,21,48,3,1,3,No,11,3,1,3,Yes
+1129,49,Female,Research & Development,Laboratory Technician,3,Divorced,15,13,29,150,1,1,4,No,15,2,4,3,No
+1130,48,Female,Sales,Sales Representative,3,Married,11,8,18,65,3,2,3,No,4,1,0,3,Yes
+1131,52,Female,Sales,Sales Representative,3,Married,6,6,26,198,2,3,2,Yes,2,7,1,3,Yes
+1132,49,Male,Research & Development,Laboratory Technician,2,Single,14,7,17,32,1,4,3,Yes,17,2,3,3,Yes
+1133,42,Male,Research & Development,Laboratory Technician,5,Married,0,0,1,93,2,2,1,Yes,29,8,6,4,Yes
+1134,35,Female,Sales,Sales Executive,1,Single,12,0,12,87,3,1,4,No,20,5,6,3,No
+1135,42,Male,Research & Development,Healthcare Representative,5,Married,21,0,24,30,1,4,2,Yes,25,1,1,3,Yes
+1136,48,Male,Sales,Manager,2,Married,25,2,27,49,2,4,3,No,6,4,4,3,No
+1137,25,Male,Research & Development,Manager,1,Single,3,0,7,84,2,1,2,No,21,1,0,3,Yes
+1138,31,Female,Research & Development,Healthcare Representative,5,Married,3,1,10,63,3,2,4,No,15,4,3,4,No
+1139,48,Male,Sales,Sales Executive,5,Single,6,6,29,145,3,4,3,Yes,8,7,0,3,No
+1140,58,Male,Research & Development,Manager,2,Single,7,7,15,182,4,4,4,Yes,7,3,1,3,No
+1141,33,Male,Research & Development,Laboratory Technician,5,Divorced,1,1,15,55,4,2,3,No,10,1,4,3,No
+1142,58,Male,Human Resources,Manager,4,Divorced,34,10,34,82,4,1,1,No,26,3,0,3,No
+1143,32,Female,Sales,Sales Executive,1,Single,14,13,15,53,1,4,2,No,6,0,5,3,No
+1144,41,Male,Research & Development,Manager,1,Divorced,4,4,21,144,2,2,3,Yes,12,3,3,3,Yes
+1145,31,Female,Sales,Manager,5,Single,4,0,12,126,4,1,2,No,24,8,5,3,No
+1146,48,Male,Human Resources,Manager,4,Married,3,2,26,195,2,2,4,Yes,16,0,5,3,Yes
+1147,27,Male,Sales,Manager,3,Divorced,8,3,10,128,4,3,3,No,4,2,3,4,No
+1148,50,Male,Research & Development,Laboratory Technician,3,Divorced,25,25,25,135,3,2,1,No,16,0,1,3,No
+1149,54,Female,Sales,Manager,3,Married,30,15,37,30,2,3,3,No,16,1,1,3,Yes
+1150,33,Male,Research & Development,Laboratory Technician,3,Married,5,4,15,93,4,2,2,Yes,1,5,4,3,No
+1151,42,Male,Research & Development,Laboratory Technician,5,Married,11,8,12,148,3,4,2,No,14,2,6,3,No
+1152,50,Female,Sales,Sales Representative,3,Married,14,13,18,166,1,3,2,Yes,27,6,1,3,No
+1153,31,Male,Research & Development,Laboratory Technician,1,Married,12,9,12,198,4,1,3,No,26,7,3,3,No
+1154,30,Male,Sales,Sales Representative,4,Married,3,2,9,107,4,4,3,No,8,8,2,3,No
+1155,47,Male,Research & Development,Manufacturing Director,3,Single,19,19,28,92,2,3,4,No,6,8,2,3,No
+1156,24,Female,Research & Development,Research Scientist,5,Married,0,1,3,155,2,3,3,Yes,5,3,4,3,No
+1157,30,Female,Research & Development,Manager,3,Divorced,3,1,12,121,1,4,2,Yes,23,5,4,4,No
+1158,52,Female,Research & Development,Manager,2,Divorced,5,1,29,71,1,3,2,No,29,0,5,3,No
+1159,58,Male,Sales,Sales Executive,4,Single,38,15,41,138,1,3,2,No,26,4,0,3,No
+1160,39,Female,Sales,Manager,4,Single,9,3,17,189,2,3,2,No,17,2,2,3,No
+1161,43,Female,Research & Development,Healthcare Representative,3,Married,1,0,18,104,4,2,2,No,7,0,1,3,No
+1162,21,Male,Research & Development,Healthcare Representative,5,Single,2,2,3,43,3,2,3,No,8,5,5,3,No
+1163,45,Male,Research & Development,Laboratory Technician,3,Single,22,22,24,131,1,4,4,No,26,2,5,3,No
+1164,46,Female,Research & Development,Laboratory Technician,2,Married,16,3,23,23,1,1,4,No,22,1,4,3,Yes
+1165,25,Female,Sales,Sales Representative,4,Single,6,2,6,60,3,4,3,No,1,4,3,3,No
+1166,46,Male,Sales,Manager,2,Single,25,24,26,153,3,2,4,Yes,12,9,1,3,No
+1167,55,Male,Research & Development,Manufacturing Director,5,Single,31,6,37,46,3,2,2,No,26,6,5,3,Yes
+1168,47,Female,Research & Development,Healthcare Representative,2,Married,4,3,27,42,2,3,2,No,20,0,2,4,No
+1169,31,Male,Research & Development,Research Scientist,4,Married,11,10,13,62,3,2,3,No,8,5,1,3,No
+1170,25,Male,Sales,Sales Representative,1,Married,1,1,3,174,3,3,3,No,22,6,5,3,Yes
+1171,28,Male,Research & Development,Laboratory Technician,2,Married,5,3,7,50,2,4,2,No,2,6,3,4,No
+1172,49,Female,Research & Development,Manager,3,Married,11,9,21,81,1,4,3,No,12,7,3,4,No
+1173,22,Male,Research & Development,Research Scientist,1,Divorced,0,1,4,25,1,4,3,No,28,2,3,3,No
+1174,21,Male,Sales,Sales Executive,2,Divorced,0,1,1,133,2,4,3,No,27,1,4,3,No
+1175,55,Male,Research & Development,Manufacturing Director,5,Married,31,31,33,129,3,1,3,No,9,2,1,3,No
+1176,30,Male,Research & Development,Healthcare Representative,4,Single,9,6,10,63,1,1,1,No,10,2,3,4,Yes
+1177,58,Female,Research & Development,Manufacturing Director,3,Married,6,2,8,61,4,2,2,Yes,25,3,6,4,No
+1178,27,Male,Research & Development,Manufacturing Director,1,Single,9,0,10,117,2,3,3,No,14,9,2,3,No
+1179,23,Male,Research & Development,Research Scientist,4,Divorced,2,1,6,57,3,1,1,No,12,2,4,3,No
+1180,58,Male,Sales,Sales Executive,3,Single,10,1,22,136,3,4,2,No,9,7,3,3,No
+1181,43,Female,Sales,Sales Executive,4,Single,22,0,25,61,1,2,2,No,27,3,5,3,No
+1182,21,Male,Research & Development,Healthcare Representative,4,Married,0,0,0,35,3,4,4,Yes,18,3,4,3,Yes
+1183,27,Male,Research & Development,Manufacturing Director,5,Divorced,0,0,4,101,4,3,3,Yes,20,9,6,3,No
+1184,20,Male,Human Resources,Human Resources,5,Married,2,0,2,152,2,2,1,No,13,2,0,3,Yes
+1185,30,Male,Sales,Sales Representative,5,Married,12,9,12,125,3,3,3,No,7,9,0,4,No
+1186,35,Female,Research & Development,Manufacturing Director,3,Divorced,6,6,11,44,3,4,1,Yes,16,5,3,3,No
+1187,39,Female,Sales,Sales Executive,2,Divorced,13,13,19,130,1,3,1,No,9,0,5,3,No
+1188,56,Female,Human Resources,Human Resources,4,Single,20,0,37,27,3,2,3,Yes,12,7,5,3,Yes
+1189,52,Male,Human Resources,Human Resources,5,Married,26,5,29,48,2,3,1,Yes,29,8,5,3,No
+1190,18,Male,Sales,Manager,4,Married,0,1,1,43,2,2,4,No,20,8,6,3,No
+1191,58,Male,Research & Development,Laboratory Technician,3,Single,6,1,37,199,1,2,4,No,19,7,6,3,No
+1192,46,Female,Sales,Manager,2,Divorced,6,5,27,154,3,4,4,No,21,1,2,3,No
+1193,51,Female,Research & Development,Manufacturing Director,3,Divorced,7,2,16,173,1,2,1,Yes,9,3,0,3,No
+1194,32,Male,Sales,Sales Representative,1,Married,4,0,11,35,2,3,2,No,1,7,0,3,No
+1195,41,Female,Research & Development,Manufacturing Director,1,Married,7,1,14,180,4,4,3,No,4,6,4,3,No
+1196,57,Female,Sales,Manager,3,Divorced,33,10,36,38,3,4,3,No,18,5,3,3,No
+1197,56,Male,Research & Development,Manager,3,Single,29,8,31,48,1,3,2,Yes,21,7,2,3,No
+1198,32,Male,Sales,Sales Representative,4,Divorced,9,8,15,130,2,3,4,No,21,0,4,4,Yes
+1199,44,Male,Research & Development,Laboratory Technician,1,Married,22,0,22,95,4,2,1,Yes,15,2,2,3,No
+1200,48,Male,Research & Development,Healthcare Representative,5,Single,20,3,31,37,3,1,2,No,23,1,6,3,No
+1201,43,Female,Research & Development,Manager,1,Married,25,6,25,182,2,1,1,No,13,8,6,4,Yes
+1202,33,Female,Research & Development,Manager,5,Single,12,5,16,131,1,1,1,No,10,3,6,3,No
+1203,48,Male,Research & Development,Manager,1,Divorced,22,4,23,63,3,3,1,No,21,2,6,3,No
+1204,24,Male,Research & Development,Research Scientist,5,Divorced,4,3,4,182,4,4,4,No,18,3,4,3,No
+1205,26,Male,Research & Development,Laboratory Technician,3,Divorced,1,0,4,95,3,1,1,No,25,7,5,4,No
+1206,58,Female,Research & Development,Healthcare Representative,3,Divorced,7,3,21,82,3,1,2,No,16,0,5,4,No
+1207,41,Male,Research & Development,Manufacturing Director,1,Married,18,8,21,181,4,2,4,Yes,4,1,0,3,No
+1208,52,Female,Research & Development,Research Scientist,5,Single,11,5,20,108,2,4,4,No,22,0,6,3,No
+1209,25,Male,Human Resources,Human Resources,4,Married,0,1,4,30,1,4,3,No,12,2,6,3,No
+1210,47,Male,Research & Development,Laboratory Technician,4,Married,26,10,29,120,1,3,1,Yes,24,6,0,3,No
+1211,32,Male,Human Resources,Human Resources,2,Married,12,5,14,190,2,2,1,Yes,7,5,5,3,Yes
+1212,42,Male,Sales,Sales Representative,4,Married,24,16,25,43,1,3,3,No,23,8,2,3,No
+1213,55,Male,Sales,Sales Representative,4,Single,35,14,36,76,4,1,3,No,18,0,4,3,No
+1214,41,Male,Sales,Manager,1,Divorced,21,4,24,177,4,1,4,Yes,23,9,6,3,No
+1215,23,Male,Research & Development,Manufacturing Director,2,Single,3,2,3,113,4,1,2,Yes,4,1,6,3,Yes
+1216,56,Female,Research & Development,Healthcare Representative,1,Single,28,10,34,102,3,2,3,No,1,7,1,3,No
+1217,46,Female,Research & Development,Laboratory Technician,2,Divorced,8,6,25,100,3,2,1,No,24,6,6,3,No
+1218,23,Female,Research & Development,Manufacturing Director,1,Divorced,5,3,5,194,1,4,2,No,28,8,3,4,No
+1219,53,Male,Research & Development,Research Scientist,2,Divorced,7,6,29,95,1,2,4,Yes,9,0,2,3,No
+1220,59,Male,Human Resources,Human Resources,2,Divorced,3,1,25,77,3,3,2,Yes,16,1,1,3,No
+1221,45,Female,Research & Development,Laboratory Technician,2,Married,10,7,27,77,1,2,2,No,14,4,6,3,No
+1222,42,Male,Research & Development,Healthcare Representative,5,Single,4,1,20,170,2,1,4,No,16,6,4,3,No
+1223,38,Male,Research & Development,Research Scientist,2,Married,18,0,20,30,3,1,1,No,7,4,2,3,No
+1224,34,Male,Human Resources,Human Resources,3,Married,16,1,16,75,4,2,1,Yes,18,6,2,3,No
+1225,28,Female,Sales,Sales Executive,5,Divorced,1,0,1,38,2,3,1,No,13,3,1,3,No
+1226,18,Male,Research & Development,Healthcare Representative,2,Divorced,0,1,0,100,3,3,2,No,4,9,2,3,Yes
+1227,53,Male,Research & Development,Laboratory Technician,3,Married,15,7,35,62,2,1,4,No,12,0,6,4,No
+1228,22,Male,Research & Development,Research Scientist,3,Single,0,0,5,101,1,4,4,No,9,4,6,4,Yes
+1229,46,Male,Sales,Sales Executive,2,Single,11,10,22,194,4,2,3,Yes,7,4,3,3,No
+1230,45,Male,Research & Development,Manager,1,Married,22,4,26,27,4,2,1,No,9,8,0,4,Yes
+1231,59,Male,Research & Development,Research Scientist,1,Divorced,8,3,37,152,4,4,2,No,4,6,3,3,No
+1232,34,Male,Research & Development,Manager,1,Married,14,12,14,199,1,3,3,No,12,4,0,3,No
+1233,45,Male,Sales,Manager,5,Divorced,11,3,25,95,1,4,1,No,21,7,6,3,Yes
+1234,43,Male,Research & Development,Research Scientist,4,Married,5,4,22,128,3,2,4,Yes,11,1,0,3,Yes
+1235,37,Male,Human Resources,Manager,1,Single,13,1,16,86,3,2,2,No,7,9,3,3,Yes
+1236,47,Female,Human Resources,Human Resources,2,Divorced,23,2,30,37,2,3,4,No,16,4,5,3,No
+1237,22,Male,Research & Development,Laboratory Technician,3,Divorced,4,2,5,158,3,4,1,No,10,5,0,3,No
+1238,40,Male,Sales,Sales Executive,5,Divorced,15,3,20,36,3,4,4,No,6,0,1,3,No
+1239,37,Male,Research & Development,Laboratory Technician,4,Single,7,4,14,44,1,2,3,No,8,1,4,3,No
+1240,26,Female,Human Resources,Manager,5,Married,2,1,9,166,1,3,2,No,27,9,5,3,Yes
+1241,33,Female,Sales,Sales Representative,5,Single,9,1,11,156,1,2,2,No,3,0,6,3,No
+1242,36,Female,Human Resources,Manager,5,Single,3,1,18,90,2,3,3,No,13,4,5,3,No
+1243,23,Female,Research & Development,Research Scientist,2,Single,4,1,5,146,1,1,2,No,1,7,5,3,No
+1244,60,Male,Research & Development,Manager,3,Divorced,3,2,31,141,3,3,4,No,25,6,2,4,Yes
+1245,42,Female,Research & Development,Laboratory Technician,4,Single,5,3,24,36,3,2,2,Yes,18,1,5,3,No
+1246,45,Male,Research & Development,Laboratory Technician,2,Married,16,15,24,76,3,1,3,Yes,25,4,0,3,No
+1247,21,Female,Research & Development,Manufacturing Director,3,Divorced,0,1,1,183,4,3,4,No,24,2,0,3,Yes
+1248,18,Female,Human Resources,Human Resources,2,Married,0,0,1,60,1,3,1,No,22,8,3,3,No
+1249,18,Male,Sales,Sales Executive,5,Married,0,0,1,25,3,4,2,Yes,9,5,0,3,Yes
+1250,30,Male,Research & Development,Manufacturing Director,5,Married,7,7,9,197,4,4,2,No,15,1,4,3,Yes
+1251,53,Male,Research & Development,Manager,1,Single,1,0,32,94,1,1,2,Yes,3,1,2,4,No
+1252,44,Male,Research & Development,Healthcare Representative,5,Married,13,5,27,96,2,3,1,Yes,8,3,3,4,No
+1253,45,Female,Sales,Sales Representative,5,Divorced,6,2,25,46,4,4,2,No,5,5,1,3,No
+1254,53,Male,Research & Development,Manufacturing Director,5,Single,22,14,28,60,2,1,4,Yes,8,1,1,3,Yes
+1255,23,Female,Sales,Sales Executive,5,Married,5,1,5,107,2,1,1,No,3,3,2,3,No
+1256,39,Male,Research & Development,Healthcare Representative,5,Divorced,15,14,18,175,1,3,2,Yes,20,8,3,3,Yes
+1257,31,Male,Research & Development,Manufacturing Director,5,Married,10,5,14,33,1,1,3,Yes,12,6,0,3,No
+1258,44,Male,Research & Development,Laboratory Technician,5,Married,17,2,20,179,1,3,1,No,7,1,3,3,No
+1259,41,Female,Human Resources,Human Resources,4,Single,10,0,12,145,3,4,4,No,27,1,3,3,Yes
+1260,30,Male,Research & Development,Healthcare Representative,5,Married,12,8,13,190,1,3,2,No,25,4,6,3,Yes
+1261,30,Female,Research & Development,Laboratory Technician,5,Married,3,0,8,173,4,1,1,No,18,7,5,3,No
+1262,56,Male,Sales,Manager,2,Divorced,18,8,33,25,4,1,1,No,15,9,1,3,No
+1263,31,Male,Research & Development,Laboratory Technician,4,Single,2,0,9,20,2,2,3,Yes,14,2,2,3,No
+1264,31,Female,Research & Development,Healthcare Representative,5,Married,5,1,12,165,3,3,1,No,4,9,5,3,No
+1265,34,Male,Sales,Sales Representative,2,Single,6,6,11,34,1,2,4,No,9,8,5,3,Yes
+1266,33,Female,Sales,Sales Representative,3,Single,7,6,11,49,3,4,3,No,3,7,1,3,No
+1267,26,Male,Research & Development,Manufacturing Director,2,Married,2,1,4,31,1,1,3,No,10,1,6,3,Yes
+1268,43,Female,Human Resources,Manager,5,Married,21,5,24,156,3,4,1,No,2,3,4,3,No
+1269,26,Female,Human Resources,Manager,1,Married,7,0,8,147,2,1,3,Yes,5,2,4,3,No
+1270,33,Female,Research & Development,Manufacturing Director,4,Divorced,14,14,15,173,1,2,3,No,27,5,1,3,No
+1271,59,Male,Human Resources,Human Resources,4,Married,25,24,34,187,1,2,1,No,23,9,0,3,No
+1272,39,Female,Research & Development,Laboratory Technician,5,Divorced,14,2,18,175,4,1,1,Yes,25,9,4,3,No
+1273,58,Male,Research & Development,Manufacturing Director,5,Single,27,3,36,141,4,2,1,Yes,10,5,3,3,No
+1274,18,Male,Research & Development,Manager,4,Divorced,0,0,0,109,4,2,4,No,8,9,3,3,No
+1275,47,Female,Research & Development,Manager,3,Married,11,10,19,132,3,3,3,No,23,1,6,4,No
+1276,48,Female,Human Resources,Human Resources,4,Divorced,8,6,11,175,3,3,1,No,10,3,4,3,No
+1277,33,Female,Sales,Manager,1,Married,12,7,13,106,4,4,3,Yes,23,3,0,3,Yes
+1278,25,Male,Research & Development,Manufacturing Director,3,Single,1,1,2,158,4,1,1,Yes,13,7,4,3,No
+1279,41,Female,Sales,Sales Representative,5,Married,22,2,23,117,4,1,2,Yes,16,6,4,3,Yes
+1280,56,Female,Research & Development,Manager,5,Divorced,9,2,15,39,2,2,4,No,15,6,6,3,No
+1281,28,Male,Research & Development,Research Scientist,5,Single,5,1,8,58,3,1,2,Yes,28,9,6,4,No
+1282,28,Male,Sales,Sales Executive,1,Married,10,6,11,88,4,2,2,No,16,8,1,3,No
+1283,23,Male,Human Resources,Manager,5,Divorced,0,0,3,78,1,1,2,No,12,2,1,3,No
+1284,40,Male,Sales,Sales Executive,2,Married,16,7,19,123,1,1,2,No,4,1,5,3,No
+1285,58,Male,Research & Development,Healthcare Representative,1,Divorced,23,14,25,67,1,1,3,No,23,8,5,3,Yes
+1286,30,Male,Human Resources,Manager,4,Single,8,4,13,170,4,2,3,No,10,1,6,3,No
+1287,23,Female,Sales,Manager,4,Single,0,0,2,100,2,2,2,Yes,6,3,5,3,No
+1288,23,Male,Research & Development,Manager,5,Single,5,4,5,178,2,2,2,No,26,2,6,3,No
+1289,32,Female,Research & Development,Manufacturing Director,5,Single,6,2,11,198,3,1,1,No,17,9,0,3,No
+1290,22,Male,Sales,Sales Representative,4,Divorced,4,3,5,117,4,2,3,No,15,9,5,3,No
+1291,47,Female,Sales,Sales Executive,1,Married,11,0,13,169,3,4,1,Yes,5,2,1,3,No
+1292,54,Male,Sales,Manager,2,Married,28,10,30,38,2,4,2,Yes,23,0,4,4,Yes
+1293,19,Male,Research & Development,Research Scientist,1,Married,0,0,1,192,3,1,4,No,11,4,1,3,No
+1294,40,Female,Research & Development,Laboratory Technician,4,Married,6,5,22,111,3,2,3,No,15,9,0,3,No
+1295,35,Male,Research & Development,Healthcare Representative,5,Single,2,2,8,171,1,3,2,No,29,5,3,3,Yes
+1296,23,Male,Sales,Manager,5,Single,1,0,1,59,2,4,2,No,5,6,6,3,No
+1297,32,Male,Human Resources,Manager,1,Single,2,0,13,135,4,3,4,Yes,3,3,5,3,No
+1298,39,Male,Sales,Sales Representative,3,Single,10,8,11,139,3,2,1,No,27,1,6,3,No
+1299,47,Male,Research & Development,Manager,5,Married,1,1,14,35,3,2,4,No,10,3,4,3,No
+1300,46,Male,Research & Development,Healthcare Representative,5,Married,12,2,28,191,2,2,1,Yes,9,0,1,4,No
+1301,44,Female,Sales,Manager,4,Single,10,10,19,67,1,2,1,No,15,2,3,3,No
+1302,59,Female,Sales,Sales Representative,5,Married,20,8,24,115,3,4,4,No,8,7,6,3,No
+1303,47,Male,Research & Development,Manager,2,Married,17,10,29,183,2,3,1,Yes,29,0,1,3,Yes
+1304,39,Male,Research & Development,Laboratory Technician,3,Single,16,3,18,161,2,3,4,No,20,7,2,3,No
+1305,22,Male,Research & Development,Laboratory Technician,4,Single,2,1,4,176,2,3,3,No,3,1,5,3,No
+1306,37,Female,Research & Development,Healthcare Representative,3,Single,9,7,11,146,3,1,2,No,6,2,2,3,No
+1307,42,Female,Research & Development,Manufacturing Director,5,Single,21,8,22,84,2,3,4,Yes,24,6,1,3,No
+1308,42,Female,Research & Development,Laboratory Technician,5,Single,24,20,25,130,1,2,1,No,25,5,0,3,Yes
+1309,46,Male,Research & Development,Healthcare Representative,5,Married,20,11,25,66,4,1,1,Yes,6,8,6,3,Yes
+1310,27,Male,Research & Development,Manager,1,Married,8,1,8,31,3,4,1,No,25,6,5,3,No
+1311,48,Male,Research & Development,Manager,1,Single,29,20,30,69,3,3,4,Yes,10,1,4,3,No
+1312,43,Male,Research & Development,Research Scientist,3,Divorced,12,8,20,121,3,1,4,No,29,8,3,4,No
+1313,20,Male,Sales,Sales Executive,3,Married,1,0,3,162,4,4,1,Yes,2,6,3,4,Yes
+1314,56,Male,Sales,Sales Executive,1,Married,21,6,24,130,2,2,2,No,17,7,2,3,No
+1315,26,Male,Human Resources,Manager,5,Married,0,0,6,176,4,3,3,Yes,3,7,1,3,No
+1316,20,Male,Sales,Manager,1,Single,0,1,2,134,1,4,3,No,7,9,6,3,No
+1317,56,Male,Research & Development,Manager,5,Divorced,35,3,38,68,1,4,1,No,22,8,0,3,Yes
+1318,42,Male,Sales,Sales Executive,1,Divorced,19,1,21,102,3,4,4,No,18,5,1,3,No
+1319,24,Male,Sales,Sales Executive,5,Married,3,2,7,81,2,1,3,No,15,1,0,3,No
+1320,36,Female,Research & Development,Manager,3,Married,6,4,10,110,4,2,1,No,6,9,4,3,No
+1321,24,Male,Research & Development,Manufacturing Director,5,Married,1,1,1,46,4,3,2,No,12,1,3,3,No
+1322,58,Female,Sales,Sales Executive,5,Married,22,16,26,32,4,4,3,No,12,8,0,3,No
+1323,51,Male,Sales,Sales Representative,1,Divorced,13,6,24,120,2,1,1,No,26,5,5,3,No
+1324,19,Male,Research & Development,Manager,5,Married,1,1,1,90,1,4,1,Yes,22,3,6,3,Yes
+1325,24,Female,Sales,Manager,1,Married,3,0,3,109,4,2,1,No,14,9,0,3,No
+1326,59,Male,Human Resources,Manager,5,Married,9,8,16,148,2,2,2,No,4,1,6,3,No
+1327,23,Female,Sales,Sales Executive,1,Married,4,0,5,74,3,3,3,Yes,8,0,0,3,No
+1328,38,Male,Sales,Sales Executive,3,Single,18,13,18,165,1,1,3,No,2,2,6,3,No
+1329,49,Male,Sales,Manager,5,Married,27,8,27,102,1,3,3,Yes,9,2,1,3,No
+1330,25,Male,Research & Development,Manufacturing Director,3,Married,4,2,6,194,3,1,4,Yes,9,3,2,3,No
+1331,48,Male,Research & Development,Healthcare Representative,3,Single,21,1,28,181,2,3,4,No,29,1,4,3,No
+1332,22,Male,Research & Development,Healthcare Representative,1,Single,1,1,5,78,2,4,2,No,13,3,3,3,No
+1333,30,Female,Sales,Manager,1,Married,5,4,6,126,1,2,2,No,2,8,3,3,No
+1334,33,Female,Research & Development,Manufacturing Director,2,Single,4,3,4,44,1,4,1,Yes,27,2,2,3,Yes
+1335,27,Male,Research & Development,Laboratory Technician,1,Single,2,1,2,120,1,1,1,No,14,0,6,3,No
+1336,34,Male,Research & Development,Manufacturing Director,3,Married,7,6,12,147,4,1,1,No,6,0,4,3,No
+1337,47,Male,Research & Development,Laboratory Technician,1,Single,17,17,28,151,3,1,2,No,13,9,5,3,No
+1338,58,Female,Sales,Sales Executive,2,Divorced,11,1,14,122,4,4,4,No,16,4,5,3,Yes
+1339,39,Male,Research & Development,Manager,4,Married,20,1,22,183,3,4,1,No,2,4,2,3,No
+1340,23,Male,Research & Development,Research Scientist,5,Married,0,1,6,25,4,2,2,Yes,7,8,0,3,No
+1341,20,Male,Sales,Sales Representative,5,Married,1,1,2,171,4,2,2,No,18,2,0,3,No
+1342,36,Male,Research & Development,Laboratory Technician,1,Married,3,2,18,138,4,4,1,Yes,4,9,1,3,No
+1343,35,Female,Sales,Sales Executive,3,Married,5,1,14,43,1,4,1,No,11,6,1,3,Yes
+1344,52,Female,Research & Development,Research Scientist,3,Divorced,5,3,26,136,2,1,1,Yes,13,9,2,3,No
+1345,54,Male,Research & Development,Research Scientist,3,Single,34,30,36,142,2,3,2,No,4,9,6,3,No
+1346,54,Male,Research & Development,Laboratory Technician,5,Single,29,22,35,26,2,1,4,No,20,4,3,3,Yes
+1347,49,Female,Sales,Sales Representative,5,Married,31,7,31,198,3,1,3,No,10,0,0,3,No
+1348,35,Female,Sales,Sales Representative,4,Divorced,7,6,18,194,2,3,1,Yes,3,4,5,3,Yes
+1349,31,Male,Sales,Manager,2,Divorced,4,4,7,52,3,1,1,No,27,3,5,3,No
+1350,46,Female,Research & Development,Research Scientist,5,Married,24,9,27,58,1,1,2,No,23,4,5,3,Yes
+1351,30,Male,Research & Development,Research Scientist,4,Divorced,12,2,13,69,2,1,4,Yes,8,7,0,3,No
+1352,30,Female,Sales,Manager,1,Married,10,6,12,45,2,3,4,Yes,13,0,4,3,No
+1353,33,Male,Sales,Sales Executive,1,Divorced,2,2,6,118,3,1,4,No,6,0,3,3,No
+1354,37,Female,Sales,Sales Representative,4,Divorced,0,0,5,100,1,3,1,Yes,3,0,4,4,Yes
+1355,42,Male,Sales,Sales Representative,5,Divorced,10,4,12,103,2,2,1,Yes,9,3,6,4,No
+1356,27,Male,Research & Development,Laboratory Technician,3,Divorced,5,4,9,61,1,3,3,No,16,8,6,3,No
+1357,23,Female,Sales,Manager,4,Divorced,0,0,1,75,4,2,3,Yes,6,0,0,4,Yes
+1358,30,Male,Sales,Sales Executive,4,Married,0,0,6,146,3,3,2,Yes,24,3,5,3,No
+1359,42,Male,Sales,Sales Executive,2,Single,8,8,12,26,2,4,4,No,29,0,5,3,No
+1360,20,Female,Sales,Sales Executive,3,Married,2,2,2,24,3,2,3,No,13,8,1,3,No
+1361,21,Female,Research & Development,Manager,2,Divorced,0,0,0,186,2,2,1,Yes,16,1,0,3,No
+1362,44,Male,Sales,Sales Executive,5,Married,23,8,25,29,1,2,2,No,27,7,4,3,No
+1363,48,Female,Research & Development,Healthcare Representative,4,Married,7,7,15,51,2,2,1,No,10,9,6,3,No
+1364,51,Male,Sales,Sales Executive,4,Married,23,1,27,98,2,4,4,No,23,4,3,3,No
+1365,33,Male,Human Resources,Human Resources,2,Married,10,9,15,32,4,4,1,No,13,7,2,3,No
+1366,60,Female,Human Resources,Manager,4,Divorced,16,15,31,61,2,2,3,No,3,2,6,3,No
+1367,18,Female,Research & Development,Healthcare Representative,5,Single,0,1,1,161,1,3,3,No,5,9,6,4,No
+1368,38,Male,Research & Development,Laboratory Technician,5,Divorced,9,6,14,116,2,2,3,No,15,3,2,3,No
+1369,53,Female,Research & Development,Manufacturing Director,4,Married,3,0,28,38,4,2,4,Yes,13,0,5,3,Yes
+1370,53,Female,Sales,Manager,3,Divorced,10,7,12,24,2,1,4,No,7,7,2,3,No
+1371,33,Female,Research & Development,Manufacturing Director,2,Married,10,6,11,73,3,3,4,No,10,6,0,3,No
+1372,29,Male,Sales,Manager,1,Divorced,9,4,12,57,2,1,3,No,5,8,3,3,Yes
+1373,49,Male,Sales,Sales Representative,4,Single,21,21,21,157,2,1,3,No,20,6,3,3,No
+1374,20,Male,Sales,Sales Executive,2,Married,2,2,2,103,3,1,4,No,6,4,3,3,No
+1375,25,Male,Research & Development,Research Scientist,2,Single,3,2,5,151,2,1,4,No,11,8,1,3,No
+1376,60,Male,Sales,Manager,5,Married,14,7,19,62,4,2,2,No,3,6,6,4,No
+1377,20,Female,Sales,Sales Representative,3,Single,2,2,2,131,2,1,3,No,3,8,6,3,No
+1378,28,Male,Research & Development,Laboratory Technician,3,Single,3,0,8,136,2,4,4,No,12,3,2,3,No
+1379,24,Male,Research & Development,Manufacturing Director,1,Single,1,1,7,140,1,4,4,Yes,15,0,1,3,No
+1380,42,Female,Sales,Manager,2,Single,14,2,18,75,4,2,2,No,28,0,2,3,No
+1381,34,Male,Research & Development,Healthcare Representative,3,Married,13,7,17,151,2,3,1,Yes,22,4,6,3,No
+1382,27,Male,Research & Development,Manufacturing Director,5,Divorced,9,7,10,154,1,2,1,Yes,21,1,5,3,No
+1383,46,Female,Research & Development,Manufacturing Director,4,Married,7,0,14,110,2,3,1,No,21,4,5,4,No
+1384,35,Male,Sales,Manager,2,Married,7,5,9,69,3,4,4,No,1,6,1,4,No
+1385,55,Female,Research & Development,Manager,1,Divorced,30,7,35,137,3,4,2,No,20,2,4,4,No
+1386,53,Male,Research & Development,Manufacturing Director,4,Married,14,1,26,159,2,4,3,No,13,3,2,3,Yes
+1387,57,Male,Sales,Manager,2,Divorced,33,24,36,117,2,4,1,No,9,6,6,3,No
+1388,31,Male,Human Resources,Human Resources,5,Married,12,0,13,100,1,3,1,No,17,6,2,3,No
+1389,58,Female,Human Resources,Manager,5,Single,12,6,13,132,4,2,1,No,9,4,3,3,No
+1390,58,Male,Sales,Sales Representative,4,Single,12,2,41,20,1,2,1,No,10,6,4,3,Yes
+1391,27,Male,Research & Development,Laboratory Technician,3,Divorced,3,0,8,163,1,3,1,No,21,3,4,3,No
+1392,49,Male,Sales,Sales Representative,4,Divorced,14,10,16,32,4,3,2,No,10,3,4,3,No
+1393,19,Male,Research & Development,Research Scientist,5,Married,1,0,2,177,1,3,2,Yes,7,5,5,3,Yes
+1394,40,Male,Research & Development,Healthcare Representative,5,Divorced,12,8,22,181,2,4,1,No,2,9,1,3,No
+1395,52,Male,Sales,Manager,5,Married,5,5,11,96,1,4,3,No,6,8,3,4,No
+1396,36,Male,Research & Development,Manager,5,Divorced,1,1,16,48,3,4,2,No,26,2,5,3,No
+1397,60,Female,Sales,Sales Representative,3,Married,9,3,11,153,4,2,3,No,8,2,4,4,No
+1398,60,Female,Sales,Manager,3,Married,4,3,6,37,4,2,4,No,29,7,6,3,Yes
+1399,55,Male,Research & Development,Healthcare Representative,1,Married,26,7,31,58,3,1,3,No,18,3,5,4,Yes
+1400,34,Female,Sales,Manager,3,Married,5,1,5,95,3,3,1,No,27,0,1,3,No
+1401,57,Female,Research & Development,Manager,4,Married,22,16,23,66,3,4,3,Yes,15,1,6,3,No
+1402,37,Male,Human Resources,Manager,4,Married,19,2,19,179,4,4,2,No,16,5,0,3,No
+1403,20,Female,Research & Development,Healthcare Representative,4,Single,2,1,3,150,1,4,2,No,5,9,6,3,Yes
+1404,38,Male,Research & Development,Manager,2,Single,0,1,20,196,2,4,3,No,2,2,2,3,No
+1405,60,Female,Human Resources,Human Resources,5,Single,9,1,32,185,2,4,2,No,12,9,1,4,No
+1406,23,Male,Research & Development,Healthcare Representative,5,Single,1,1,6,173,3,3,3,Yes,15,6,6,3,No
+1407,37,Male,Research & Development,Laboratory Technician,1,Single,16,14,19,58,4,3,1,No,20,3,3,3,Yes
+1408,58,Male,Research & Development,Laboratory Technician,1,Divorced,30,1,39,135,2,3,2,No,25,1,5,3,No
+1409,56,Female,Sales,Sales Representative,3,Married,16,6,16,101,2,4,1,No,26,8,6,3,Yes
+1410,30,Female,Sales,Manager,1,Single,11,1,12,65,1,1,2,Yes,10,1,6,3,Yes
+1411,47,Female,Research & Development,Laboratory Technician,4,Married,26,6,29,50,4,3,2,No,17,6,3,3,No
+1412,20,Male,Research & Development,Manufacturing Director,1,Married,2,2,3,170,2,1,1,No,13,0,5,3,No
+1413,44,Female,Sales,Sales Executive,1,Divorced,22,14,23,58,1,3,1,No,9,5,5,3,No
+1414,47,Male,Sales,Manager,4,Married,1,0,15,35,1,1,2,No,27,1,4,3,No
+1415,54,Female,Research & Development,Research Scientist,4,Married,9,1,24,23,2,4,4,No,25,5,1,3,Yes
+1416,29,Male,Research & Development,Manufacturing Director,3,Divorced,6,2,10,179,1,2,2,No,20,0,1,3,No
+1417,60,Male,Research & Development,Laboratory Technician,1,Divorced,33,13,34,133,3,4,3,No,22,5,0,4,No
+1418,43,Male,Sales,Manager,4,Single,14,0,18,31,3,4,4,No,1,0,4,3,No
+1419,23,Male,Research & Development,Healthcare Representative,5,Divorced,3,2,5,161,3,3,1,Yes,25,1,1,3,No
+1420,59,Female,Research & Development,Research Scientist,2,Divorced,35,11,35,197,3,2,3,No,2,2,4,3,Yes
+1421,58,Female,Research & Development,Manufacturing Director,2,Married,24,20,34,70,4,3,1,Yes,21,2,0,4,No
+1422,44,Male,Research & Development,Healthcare Representative,1,Divorced,10,8,22,171,2,1,4,No,18,6,5,4,No
+1423,21,Male,Sales,Sales Executive,5,Single,0,0,4,74,4,2,3,No,10,0,5,3,No
+1424,48,Male,Research & Development,Manufacturing Director,4,Married,5,5,28,78,3,1,3,No,13,2,0,3,No
+1425,24,Female,Research & Development,Laboratory Technician,3,Divorced,2,1,6,31,2,2,4,No,20,6,4,3,No
+1426,50,Female,Research & Development,Manager,5,Married,14,6,25,177,4,2,2,Yes,11,1,1,3,No
+1427,18,Male,Human Resources,Manager,4,Divorced,0,1,1,133,4,3,3,No,22,5,5,3,No
+1428,27,Female,Research & Development,Manufacturing Director,2,Single,0,1,9,28,1,3,1,No,1,5,3,3,No
+1429,51,Male,Research & Development,Laboratory Technician,5,Married,33,16,33,20,2,2,1,Yes,10,7,3,4,Yes
+1430,39,Male,Research & Development,Manufacturing Director,2,Single,5,3,14,143,3,3,2,Yes,22,2,2,3,Yes
+1431,59,Male,Sales,Sales Representative,4,Married,14,3,39,124,1,1,1,No,17,8,6,3,Yes
+1432,30,Male,Sales,Sales Executive,4,Married,7,5,8,120,1,3,3,No,4,4,3,3,No
+1433,58,Female,Sales,Sales Executive,5,Married,34,32,39,178,1,1,1,Yes,25,7,2,3,Yes
+1434,19,Female,Sales,Sales Representative,5,Divorced,0,1,2,139,1,3,3,No,12,8,0,3,Yes
+1435,32,Male,Sales,Sales Representative,5,Married,2,2,6,156,4,1,1,Yes,14,1,1,3,No
+1436,22,Male,Research & Development,Healthcare Representative,5,Divorced,2,1,2,140,2,2,2,No,21,7,6,3,No
+1437,52,Male,Research & Development,Research Scientist,3,Single,10,7,32,90,3,4,3,Yes,28,6,2,3,No
+1438,47,Male,Research & Development,Research Scientist,5,Divorced,9,2,29,40,4,1,2,Yes,14,3,3,3,Yes
+1439,30,Male,Research & Development,Healthcare Representative,5,Married,1,1,3,76,4,2,4,Yes,6,6,6,3,No
+1440,44,Male,Research & Development,Manager,5,Married,15,14,16,23,4,2,3,No,28,2,5,3,No
+1441,21,Male,Research & Development,Research Scientist,2,Single,3,1,4,43,4,3,1,Yes,22,0,3,3,Yes
+1442,57,Male,Sales,Sales Executive,4,Single,1,0,8,159,2,1,3,No,27,0,6,3,No
+1443,44,Male,Research & Development,Manufacturing Director,3,Single,25,7,27,154,1,4,3,No,8,5,1,3,No
+1444,42,Male,Sales,Manager,4,Single,2,0,25,124,2,4,1,Yes,27,7,4,3,Yes
+1445,30,Male,Research & Development,Healthcare Representative,2,Single,4,4,6,101,4,2,4,No,15,2,5,3,No
+1446,55,Male,Sales,Sales Representative,4,Single,15,2,30,140,3,2,3,No,20,8,2,3,No
+1447,41,Female,Sales,Manager,3,Single,10,10,18,82,1,1,3,Yes,26,1,6,3,No
+1448,40,Male,Human Resources,Human Resources,4,Single,14,9,16,163,1,4,1,No,3,5,0,4,Yes
+1449,44,Male,Research & Development,Research Scientist,2,Married,10,2,25,56,2,2,1,No,19,3,1,3,No
+1450,52,Female,Research & Development,Manufacturing Director,4,Single,17,10,21,59,3,1,2,Yes,2,2,3,4,Yes
+1451,38,Male,Research & Development,Healthcare Representative,4,Single,5,5,21,94,2,1,3,No,9,7,2,3,No
+1452,46,Male,Research & Development,Research Scientist,1,Single,12,10,15,195,4,1,2,Yes,10,1,6,3,No
+1453,46,Female,Sales,Manager,3,Married,10,5,28,87,1,3,2,No,29,8,4,3,No
+1454,60,Female,Research & Development,Manufacturing Director,3,Married,16,2,38,125,1,1,1,No,13,5,3,3,No
+1455,33,Male,Research & Development,Laboratory Technician,2,Married,13,6,13,157,4,1,1,No,29,4,0,3,No
+1456,48,Female,Research & Development,Laboratory Technician,5,Married,15,7,26,62,4,3,2,No,20,0,3,3,No
+1457,53,Female,Sales,Manager,3,Married,20,0,21,52,4,3,2,No,5,4,1,3,No
+1458,18,Female,Sales,Manager,4,Single,0,1,1,185,3,4,2,No,27,1,0,3,No
+1459,53,Female,Sales,Sales Executive,1,Divorced,13,8,13,142,3,3,4,No,7,7,4,3,No
+1460,26,Male,Research & Development,Manufacturing Director,2,Single,5,4,6,185,4,3,1,No,2,4,2,3,No
+1461,41,Male,Research & Development,Laboratory Technician,1,Divorced,8,4,10,109,4,2,4,Yes,18,5,5,3,No
+1462,26,Female,Sales,Sales Representative,1,Married,5,3,6,173,1,3,3,Yes,20,5,3,4,Yes
+1463,36,Male,Sales,Sales Executive,4,Married,3,1,4,22,3,3,1,No,5,3,0,3,No
+1464,25,Female,Sales,Sales Representative,5,Married,6,4,6,85,2,3,4,Yes,15,2,2,3,No
+1465,38,Male,Sales,Manager,4,Single,14,8,15,53,3,2,3,No,12,9,6,3,No
+1466,23,Male,Research & Development,Healthcare Representative,3,Married,3,0,5,122,1,3,2,No,23,4,3,3,No
+1467,36,Female,Research & Development,Manufacturing Director,1,Married,13,9,13,23,1,1,1,No,25,0,0,3,Yes
+1468,31,Male,Research & Development,Research Scientist,4,Married,1,0,7,149,1,3,4,Yes,29,0,6,3,No
+1469,52,Female,Research & Development,Research Scientist,2,Married,24,3,30,24,1,3,2,No,5,6,4,3,No
+1470,51,Male,Research & Development,Healthcare Representative,2,Single,0,0,23,137,4,4,4,No,10,1,2,3,No
+1471,38,Female,Research & Development,Manager,2,Divorced,16,8,20,189,3,3,3,No,25,4,0,3,No
+1472,44,Female,Sales,Sales Executive,2,Married,12,9,18,172,1,3,1,No,4,3,1,3,Yes
+1473,33,Male,Human Resources,Manager,2,Married,15,3,15,95,1,4,3,No,6,2,2,3,Yes
+1474,48,Female,Sales,Sales Representative,2,Single,30,12,30,97,2,2,4,No,15,5,4,4,No
+1475,55,Female,Sales,Manager,1,Married,13,7,30,192,2,4,2,Yes,6,8,4,3,No
+1476,32,Female,Sales,Sales Executive,2,Married,12,12,15,66,2,2,1,No,12,2,5,4,Yes
+1477,41,Female,Research & Development,Manager,1,Single,16,7,16,149,3,3,4,No,4,2,0,3,No
+1478,51,Male,Sales,Sales Executive,4,Married,15,5,17,127,4,3,2,No,17,6,5,3,No
+1479,24,Male,Research & Development,Healthcare Representative,4,Married,1,0,1,110,3,4,4,No,29,9,1,3,No
+1480,46,Male,Research & Development,Laboratory Technician,4,Single,0,0,0,147,3,1,3,Yes,10,9,4,4,No
+1481,35,Female,Sales,Sales Representative,5,Divorced,3,2,9,128,3,1,4,Yes,2,2,6,3,No
+1482,37,Male,Research & Development,Research Scientist,4,Married,0,0,6,64,4,2,2,Yes,22,2,5,3,No
+1483,21,Female,Research & Development,Manager,2,Divorced,3,2,4,148,4,1,3,Yes,20,6,3,4,No
+1484,45,Female,Research & Development,Research Scientist,1,Married,15,4,21,170,4,3,1,No,23,8,4,4,No
+1485,42,Female,Research & Development,Manufacturing Director,1,Married,21,7,23,68,4,2,3,Yes,10,0,4,3,No
+1486,46,Male,Research & Development,Laboratory Technician,5,Single,7,5,21,60,3,3,1,No,19,7,1,3,No
+1487,29,Male,Research & Development,Research Scientist,4,Married,10,5,10,120,1,1,1,No,23,8,2,3,No
+1488,24,Female,Sales,Sales Executive,4,Married,4,0,4,183,1,1,2,No,29,3,4,4,No
+1489,20,Female,Sales,Sales Executive,3,Single,2,2,2,72,1,2,3,Yes,10,5,3,3,No
+1490,55,Male,Sales,Manager,3,Single,30,7,34,171,1,4,2,Yes,6,2,4,3,No
+1491,43,Female,Research & Development,Healthcare Representative,3,Married,23,5,23,38,3,1,3,No,4,8,3,4,No
+1492,22,Male,Research & Development,Healthcare Representative,2,Single,3,2,3,95,3,2,4,No,1,2,3,3,No
+1493,45,Female,Research & Development,Laboratory Technician,2,Married,10,9,24,181,3,2,4,No,14,2,0,3,No
+1494,44,Female,Research & Development,Healthcare Representative,3,Divorced,22,2,27,36,2,3,4,No,2,9,1,3,No
+1495,32,Female,Sales,Manager,2,Single,14,8,14,187,3,3,3,No,7,8,1,3,No
+1496,34,Male,Human Resources,Manager,1,Divorced,13,8,16,91,2,4,1,Yes,3,5,1,3,No
+1497,43,Male,Research & Development,Research Scientist,2,Married,24,19,26,50,3,3,3,No,24,6,1,3,No
+1498,24,Female,Research & Development,Manager,1,Married,2,2,5,174,2,1,4,No,28,1,3,3,No
+1499,18,Male,Sales,Sales Representative,4,Married,0,1,1,88,1,4,3,Yes,16,0,3,3,No
+1500,27,Female,Human Resources,Human Resources,4,Single,3,1,6,118,2,3,4,Yes,12,9,1,3,No
+1501,25,Male,Sales,Sales Executive,2,Single,3,1,6,68,3,1,1,Yes,21,3,3,3,No
+1502,45,Female,Research & Development,Healthcare Representative,1,Single,9,0,13,76,1,2,1,No,27,2,1,3,No
+1503,58,Male,Sales,Sales Executive,2,Divorced,30,7,30,41,1,3,1,No,23,4,2,3,No
+1504,54,Female,Human Resources,Manager,4,Divorced,9,0,29,118,1,3,4,No,14,2,0,3,No
+1505,54,Male,Sales,Sales Representative,5,Divorced,33,4,33,20,2,4,1,Yes,19,5,4,4,No
+1506,45,Male,Sales,Sales Representative,2,Married,4,4,19,45,4,3,1,No,24,5,2,3,No
+1507,23,Female,Research & Development,Laboratory Technician,3,Single,0,1,4,184,1,4,4,Yes,7,7,2,3,Yes
+1508,24,Female,Research & Development,Research Scientist,2,Single,0,1,7,131,3,3,3,No,10,0,2,3,No
+1509,34,Male,Human Resources,Human Resources,5,Divorced,10,3,16,64,3,1,4,No,21,3,3,4,No
+1510,21,Male,Sales,Sales Representative,4,Divorced,3,2,3,157,2,4,3,Yes,6,5,0,4,No
+1511,44,Female,Research & Development,Manufacturing Director,4,Divorced,26,17,27,127,2,1,1,Yes,9,3,1,3,No
+1512,23,Female,Sales,Sales Executive,3,Single,1,0,6,56,1,1,1,No,25,9,5,3,No
+1513,40,Female,Human Resources,Manager,1,Single,0,0,0,25,1,1,2,No,10,5,1,3,No
+1514,23,Male,Sales,Sales Representative,5,Married,1,1,5,62,4,4,3,Yes,29,2,3,3,Yes
+1515,33,Female,Human Resources,Human Resources,3,Divorced,10,10,15,52,1,2,1,Yes,17,3,4,3,Yes
+1516,54,Male,Human Resources,Human Resources,3,Married,13,7,32,188,4,1,3,Yes,7,0,2,3,Yes
+1517,40,Male,Research & Development,Laboratory Technician,5,Married,19,17,21,130,3,2,3,No,18,0,2,3,No
+1518,29,Female,Research & Development,Healthcare Representative,2,Divorced,6,4,6,179,3,3,2,No,25,9,6,3,Yes
+1519,29,Female,Research & Development,Manager,1,Divorced,11,1,11,144,1,2,1,Yes,24,6,6,3,Yes
+1520,41,Male,Research & Development,Manufacturing Director,3,Married,4,3,9,177,1,2,2,No,14,9,2,3,No
+1521,49,Male,Research & Development,Manufacturing Director,5,Married,15,4,25,185,3,4,1,No,7,5,6,3,No
+1522,56,Female,Sales,Sales Executive,3,Married,26,5,33,23,3,3,3,Yes,13,9,5,3,No
+1523,59,Male,Research & Development,Laboratory Technician,3,Divorced,22,12,32,182,1,4,1,No,12,6,0,3,No
+1524,60,Female,Human Resources,Manager,2,Divorced,37,28,43,98,3,2,4,Yes,16,1,0,3,Yes
+1525,27,Female,Research & Development,Manufacturing Director,2,Married,3,0,9,181,3,3,1,No,2,0,3,3,No
+1526,44,Male,Human Resources,Manager,3,Single,15,15,18,123,4,2,3,No,9,7,4,3,No
+1527,40,Male,Research & Development,Healthcare Representative,2,Married,19,14,20,190,3,4,2,No,8,6,2,3,No
+1528,41,Female,Research & Development,Manager,4,Married,22,19,23,115,3,2,2,No,22,9,2,3,No
+1529,55,Female,Research & Development,Research Scientist,4,Divorced,28,27,33,126,3,1,3,No,2,5,3,3,No
+1530,23,Female,Human Resources,Manager,5,Single,4,0,5,88,1,4,4,Yes,18,5,2,4,Yes
+1531,48,Female,Sales,Sales Executive,2,Divorced,12,1,25,189,4,1,2,Yes,21,4,3,4,No
+1532,30,Male,Research & Development,Laboratory Technician,3,Divorced,2,1,2,157,2,2,4,No,1,3,5,4,No
+1533,36,Female,Research & Development,Manufacturing Director,3,Married,2,0,3,192,2,2,4,No,11,3,3,3,No
+1534,53,Female,Human Resources,Manager,2,Single,19,3,28,50,4,4,2,No,5,3,6,3,No
+1535,54,Female,Research & Development,Laboratory Technician,5,Married,24,19,32,96,4,1,1,No,16,8,2,3,No
+1536,34,Male,Research & Development,Manufacturing Director,3,Divorced,15,5,16,109,3,2,4,Yes,26,7,4,3,No
+1537,22,Male,Research & Development,Healthcare Representative,5,Divorced,1,0,5,29,1,4,1,Yes,19,2,3,3,Yes
+1538,40,Female,Research & Development,Manufacturing Director,1,Divorced,15,3,21,160,3,1,2,No,16,0,0,3,Yes
+1539,36,Male,Research & Development,Manufacturing Director,3,Married,10,6,16,88,4,3,3,No,1,8,0,3,No
+1540,59,Male,Research & Development,Manufacturing Director,3,Single,20,2,35,128,2,1,4,Yes,23,5,6,3,No
+1541,48,Male,Research & Development,Manufacturing Director,4,Single,14,9,17,124,1,2,1,No,19,1,0,3,No
+1542,50,Female,Research & Development,Manufacturing Director,4,Married,29,27,31,79,1,1,3,Yes,19,1,3,3,No
+1543,50,Female,Sales,Manager,1,Single,13,10,30,29,4,4,2,No,6,8,4,3,No
+1544,50,Female,Research & Development,Healthcare Representative,3,Married,12,1,20,131,4,2,2,Yes,15,3,5,3,No
+1545,53,Male,Research & Development,Manager,5,Married,11,7,36,146,4,4,4,No,19,4,2,3,No
+1546,35,Female,Research & Development,Research Scientist,5,Married,3,0,13,143,1,3,4,No,21,9,5,3,No
+1547,47,Male,Sales,Manager,2,Married,19,2,29,128,4,4,2,No,13,9,1,3,No
+1548,50,Female,Research & Development,Research Scientist,3,Divorced,9,7,23,113,1,2,4,Yes,27,9,1,3,No
+1549,41,Male,Research & Development,Laboratory Technician,2,Married,20,15,22,64,1,1,4,Yes,11,8,3,3,Yes
+1550,22,Male,Human Resources,Manager,4,Single,3,1,3,168,4,2,1,No,27,3,1,3,No
+1551,35,Female,Research & Development,Laboratory Technician,3,Divorced,6,1,11,28,2,1,1,Yes,1,9,1,3,Yes
+1552,54,Male,Sales,Sales Representative,5,Married,18,10,22,99,4,3,4,No,1,1,3,3,No
+1553,20,Female,Human Resources,Human Resources,1,Married,0,0,0,73,3,1,3,No,7,1,0,3,No
+1554,39,Male,Research & Development,Laboratory Technician,5,Divorced,6,1,8,70,2,1,3,Yes,11,7,0,3,Yes
+1555,34,Female,Research & Development,Healthcare Representative,2,Married,2,1,13,59,1,3,3,No,18,6,6,3,No
+1556,55,Male,Human Resources,Manager,3,Single,4,0,30,42,3,4,2,No,27,8,5,3,No
+1557,48,Male,Human Resources,Human Resources,2,Divorced,10,6,21,187,2,1,2,No,28,6,5,3,No
+1558,40,Female,Human Resources,Human Resources,1,Single,15,15,17,157,1,4,2,No,15,6,6,3,No
+1559,53,Female,Sales,Sales Representative,4,Married,29,19,35,141,4,2,3,Yes,25,5,2,3,Yes
+1560,52,Female,Research & Development,Research Scientist,2,Married,29,13,35,154,2,1,1,Yes,9,7,4,3,No
+1561,46,Male,Research & Development,Healthcare Representative,1,Married,19,18,27,151,1,4,4,No,6,5,1,3,Yes
+1562,42,Female,Sales,Sales Executive,3,Married,14,5,18,130,4,1,3,No,18,8,3,4,No
+1563,47,Female,Research & Development,Manufacturing Director,1,Single,6,0,9,43,4,4,2,No,13,2,3,3,No
+1564,21,Male,Sales,Sales Executive,2,Divorced,0,1,1,62,3,4,1,No,13,6,1,3,No
+1565,58,Female,Research & Development,Laboratory Technician,4,Married,25,19,28,47,1,1,4,No,9,4,5,3,No
+1566,36,Male,Sales,Manager,4,Married,0,1,2,164,4,4,3,No,6,9,2,3,No
+1567,50,Male,Human Resources,Manager,4,Married,31,19,31,71,4,3,1,No,14,9,0,3,No
+1568,58,Male,Sales,Sales Executive,5,Divorced,22,22,33,55,4,4,3,Yes,1,6,1,3,No
+1569,35,Male,Research & Development,Healthcare Representative,2,Single,15,5,15,50,2,2,4,Yes,3,7,0,3,Yes
+1570,36,Female,Sales,Sales Representative,3,Married,11,6,14,61,2,3,2,No,20,3,5,3,No
+1571,42,Male,Research & Development,Healthcare Representative,4,Single,20,13,24,66,4,4,3,Yes,4,5,4,4,No
+1572,40,Male,Research & Development,Manufacturing Director,5,Married,6,5,20,93,2,2,4,No,26,3,6,3,No
+1573,46,Male,Research & Development,Laboratory Technician,4,Divorced,7,1,17,95,2,3,4,Yes,6,6,2,4,No
+1574,58,Male,Sales,Sales Representative,1,Single,14,13,38,47,4,1,4,No,10,7,0,3,No
+1575,48,Male,Sales,Sales Executive,4,Single,24,16,28,133,1,1,3,No,12,5,3,3,Yes
+1576,55,Male,Research & Development,Laboratory Technician,2,Single,28,15,30,190,2,2,1,No,5,9,6,3,No
+1577,40,Male,Research & Development,Manager,3,Married,10,10,16,26,2,1,3,No,20,6,2,3,Yes
+1578,44,Female,Sales,Manager,5,Married,22,8,26,179,2,2,2,No,29,2,1,3,No
+1579,47,Female,Sales,Manager,1,Single,14,7,19,190,3,4,1,No,8,2,5,3,No
+1580,52,Male,Sales,Sales Executive,3,Married,16,1,17,140,3,3,4,No,28,1,0,3,No
+1581,54,Male,Sales,Sales Representative,2,Single,10,10,17,140,2,3,3,Yes,28,6,5,3,Yes
+1582,55,Male,Research & Development,Manufacturing Director,3,Single,26,26,36,164,2,2,3,No,22,1,0,4,No
+1583,53,Male,Human Resources,Manager,1,Single,32,25,33,181,1,3,1,No,9,5,2,3,No
+1584,47,Male,Research & Development,Laboratory Technician,4,Married,23,16,26,34,1,1,4,No,3,1,6,3,No
+1585,55,Male,Sales,Sales Representative,3,Married,12,3,13,159,4,1,3,Yes,7,3,5,3,No
+1586,39,Female,Sales,Sales Executive,2,Married,12,11,13,98,1,1,4,Yes,29,1,0,3,Yes
+1587,50,Female,Research & Development,Manufacturing Director,3,Married,24,19,26,133,2,2,3,No,14,2,3,4,Yes
+1588,46,Female,Human Resources,Human Resources,4,Single,21,7,24,125,4,1,2,No,20,1,5,3,No
+1589,42,Male,Research & Development,Research Scientist,5,Single,3,2,25,189,4,1,1,No,20,5,3,3,No
+1590,26,Male,Research & Development,Manager,2,Married,0,1,2,176,3,3,2,Yes,22,5,3,3,No
+1591,52,Male,Sales,Manager,5,Married,34,9,34,88,1,1,1,No,7,0,0,3,No
+1592,41,Male,Sales,Manager,5,Divorced,8,8,15,134,2,3,1,Yes,23,8,6,3,No
+1593,47,Female,Sales,Sales Executive,5,Married,26,20,30,107,1,2,3,No,16,6,6,3,No
+1594,33,Male,Sales,Sales Executive,3,Married,2,0,3,133,3,2,1,Yes,19,7,3,3,No
+1595,19,Male,Research & Development,Manager,1,Single,1,1,1,146,3,3,1,No,17,4,5,3,No
+1596,23,Male,Human Resources,Human Resources,5,Divorced,5,0,6,83,2,1,2,No,28,9,2,4,No
+1597,18,Female,Research & Development,Manager,5,Married,0,1,0,141,4,3,2,Yes,20,0,6,3,No
+1598,41,Female,Sales,Sales Representative,2,Single,14,10,18,23,3,4,4,No,20,0,6,4,No
+1599,24,Female,Sales,Manager,3,Single,2,1,2,108,2,4,2,No,11,5,1,3,No
+1600,60,Male,Research & Development,Manufacturing Director,1,Married,9,7,19,182,3,3,2,No,12,1,1,3,No
+1601,42,Male,Sales,Manager,2,Single,24,1,24,149,3,2,4,No,24,2,0,3,No
+1602,54,Male,Research & Development,Manager,1,Single,27,27,28,73,1,4,2,No,8,2,3,4,No
+1603,27,Male,Sales,Manager,4,Single,3,0,5,36,3,1,1,No,28,2,4,3,No
+1604,22,Male,Human Resources,Manager,5,Married,1,0,2,115,3,3,2,No,28,6,0,3,No
+1605,57,Female,Research & Development,Manager,2,Married,15,13,34,51,3,3,3,Yes,8,0,3,3,No
+1606,52,Female,Sales,Sales Representative,4,Married,27,0,33,185,3,3,2,No,7,4,2,3,No
+1607,51,Male,Sales,Manager,2,Single,23,10,24,187,3,3,1,Yes,4,1,4,3,No
+1608,35,Male,Research & Development,Research Scientist,2,Divorced,9,2,13,66,3,4,3,Yes,7,2,4,3,No
+1609,30,Male,Sales,Sales Executive,1,Married,3,2,13,128,2,3,2,No,3,7,5,4,No
+1610,24,Female,Research & Development,Manager,4,Married,2,1,5,86,2,4,4,No,4,2,2,4,No
+1611,42,Male,Research & Development,Manager,3,Single,18,17,20,48,3,1,1,No,14,9,0,3,No
+1612,40,Male,Sales,Sales Executive,1,Married,16,11,18,184,3,3,3,No,15,6,6,3,No
+1613,47,Male,Research & Development,Manufacturing Director,4,Divorced,1,1,19,146,4,2,3,No,9,8,6,3,No
+1614,43,Male,Research & Development,Research Scientist,1,Divorced,7,5,25,26,1,3,2,No,12,8,5,4,Yes
+1615,55,Female,Research & Development,Manufacturing Director,2,Single,10,7,35,135,3,4,1,No,12,7,0,3,No
+1616,19,Female,Sales,Sales Representative,5,Married,0,1,1,106,2,2,3,No,3,0,2,3,Yes
+1617,59,Female,Research & Development,Manufacturing Director,1,Single,21,9,32,79,2,2,1,No,12,7,1,3,No
+1618,25,Male,Sales,Sales Executive,3,Divorced,5,1,8,71,4,4,4,No,24,0,0,4,No
+1619,39,Male,Sales,Manager,2,Married,18,3,18,32,4,2,1,No,6,9,1,3,No
+1620,47,Male,Research & Development,Research Scientist,1,Married,0,1,20,155,2,3,1,No,26,1,4,4,Yes
+1621,21,Male,Research & Development,Manager,1,Divorced,1,0,1,91,4,3,2,Yes,21,4,2,3,No
+1622,21,Female,Sales,Sales Representative,5,Married,1,0,1,92,4,4,3,Yes,16,0,0,3,No
+1623,43,Male,Sales,Sales Executive,1,Married,25,17,25,25,3,4,2,No,9,0,3,3,No
+1624,20,Female,Research & Development,Manager,2,Married,1,0,1,104,1,4,3,No,14,5,4,4,No
+1625,22,Male,Sales,Sales Representative,2,Single,2,2,5,173,2,1,4,No,10,7,6,3,Yes
+1626,38,Male,Research & Development,Manager,3,Single,3,3,9,123,1,4,1,Yes,1,9,1,3,No
+1627,56,Male,Research & Development,Laboratory Technician,5,Married,24,0,24,195,4,3,2,No,16,5,2,3,No
+1628,53,Male,Sales,Sales Executive,4,Married,21,11,32,70,4,1,3,Yes,4,9,5,3,No
+1629,27,Male,Research & Development,Laboratory Technician,5,Divorced,9,2,10,39,4,1,4,Yes,28,6,5,3,No
+1630,55,Male,Research & Development,Research Scientist,3,Divorced,20,11,27,160,4,1,3,Yes,7,9,6,3,No
+1631,54,Male,Sales,Sales Executive,1,Married,31,7,37,138,1,3,1,No,29,7,3,3,No
+1632,31,Male,Human Resources,Manager,4,Divorced,8,7,10,179,1,3,2,No,1,7,0,3,No
+1633,34,Male,Research & Development,Manufacturing Director,2,Married,7,6,15,145,2,1,3,No,16,1,5,3,Yes
+1634,33,Female,Research & Development,Manufacturing Director,3,Married,0,1,16,86,4,4,3,No,6,2,6,4,No
+1635,41,Male,Research & Development,Research Scientist,3,Single,12,1,24,31,3,2,1,No,20,0,5,3,No
+1636,52,Male,Research & Development,Research Scientist,4,Married,10,6,15,52,1,4,2,No,12,0,1,3,Yes
+1637,44,Male,Sales,Manager,4,Single,17,6,19,132,1,2,4,No,25,8,2,3,No
+1638,53,Male,Research & Development,Research Scientist,1,Single,25,17,26,40,4,2,3,No,2,9,6,3,Yes
+1639,30,Male,Sales,Manager,5,Married,8,3,10,41,3,1,3,No,25,0,6,3,No
+1640,57,Female,Sales,Manager,5,Married,31,26,31,69,1,4,2,No,18,3,6,3,No
+1641,57,Male,Sales,Sales Representative,2,Single,18,18,23,181,2,1,2,No,10,9,1,3,Yes
+1642,22,Male,Sales,Sales Representative,4,Divorced,3,0,4,167,1,2,3,No,24,1,0,3,No
+1643,50,Female,Research & Development,Manufacturing Director,1,Divorced,6,0,17,174,4,1,3,No,17,8,5,3,No
+1644,38,Male,Research & Development,Research Scientist,1,Single,13,13,20,119,1,2,1,No,22,7,3,3,No
+1645,33,Female,Human Resources,Manager,3,Single,0,0,9,110,2,4,2,No,21,1,2,3,No
+1646,32,Female,Research & Development,Manufacturing Director,2,Divorced,9,3,9,21,1,2,3,No,13,3,3,3,No
+1647,43,Male,Human Resources,Human Resources,1,Divorced,15,3,22,180,4,4,1,No,6,6,4,3,No
+1648,24,Male,Research & Development,Healthcare Representative,1,Married,2,0,5,45,1,3,4,Yes,10,9,1,3,Yes
+1649,24,Male,Sales,Sales Representative,4,Divorced,4,2,6,24,4,2,4,No,19,0,5,3,No
+1650,24,Male,Sales,Sales Executive,1,Single,1,0,2,141,3,2,2,Yes,28,3,3,3,No
+1651,42,Male,Sales,Sales Representative,2,Single,24,3,24,199,2,3,3,No,20,6,1,3,No
+1652,42,Male,Research & Development,Manager,2,Married,9,1,17,24,3,4,1,No,22,9,1,3,No
+1653,48,Female,Sales,Sales Executive,4,Single,28,15,29,84,1,1,4,Yes,23,9,0,3,No
+1654,24,Male,Sales,Sales Representative,3,Married,2,1,3,188,3,3,4,No,8,6,1,4,Yes
+1655,23,Male,Research & Development,Manufacturing Director,2,Divorced,2,0,4,174,4,1,1,No,2,0,5,3,No
+1656,48,Female,Research & Development,Healthcare Representative,5,Married,14,10,31,135,4,4,1,No,4,5,1,3,No
+1657,58,Female,Human Resources,Manager,1,Married,0,0,4,103,3,4,3,No,27,6,5,3,No
+1658,53,Female,Research & Development,Healthcare Representative,1,Married,8,8,22,67,3,3,2,No,14,3,6,3,No
+1659,59,Female,Research & Development,Healthcare Representative,4,Married,26,26,39,72,3,4,3,Yes,2,9,5,3,No
+1660,50,Male,Sales,Manager,3,Divorced,29,19,29,29,3,4,4,No,21,0,0,3,No
+1661,22,Male,Research & Development,Manufacturing Director,1,Divorced,4,1,4,81,4,1,2,No,23,4,2,3,No
+1662,45,Male,Sales,Manager,5,Single,20,14,22,172,3,4,1,No,5,9,5,4,No
+1663,32,Male,Sales,Sales Representative,4,Single,9,0,12,141,2,2,1,No,4,9,3,4,No
+1664,36,Male,Research & Development,Manager,4,Single,7,0,12,110,2,2,2,Yes,17,9,3,3,No
+1665,56,Male,Human Resources,Human Resources,2,Divorced,30,5,39,195,2,4,1,No,17,2,6,3,No
+1666,41,Male,Research & Development,Manager,1,Single,21,17,22,142,4,4,1,No,24,8,3,3,No
+1667,49,Female,Sales,Manager,4,Divorced,9,4,11,137,3,4,4,No,6,5,4,3,No
+1668,49,Male,Research & Development,Research Scientist,3,Single,12,2,21,20,4,2,2,No,10,4,5,3,Yes
+1669,52,Male,Sales,Sales Executive,1,Married,27,21,33,53,1,3,4,No,26,6,0,3,No
+1670,21,Female,Research & Development,Manufacturing Director,4,Divorced,2,2,4,171,3,2,1,No,2,8,3,3,No
+1671,31,Female,Research & Development,Research Scientist,4,Divorced,5,3,5,177,2,3,3,No,18,1,0,3,No
+1672,34,Female,Research & Development,Manufacturing Director,2,Married,9,9,16,39,1,1,1,No,7,9,5,3,Yes
+1673,29,Male,Sales,Sales Executive,2,Married,0,0,2,72,4,4,1,No,14,5,2,3,No
+1674,53,Male,Sales,Sales Executive,3,Single,3,3,23,193,3,1,2,No,25,9,2,4,Yes
+1675,57,Female,Research & Development,Manager,5,Married,5,1,25,177,3,2,2,Yes,6,1,1,4,No
+1676,46,Male,Research & Development,Manufacturing Director,1,Married,10,2,10,145,1,4,4,Yes,10,0,1,4,No
+1677,60,Male,Research & Development,Laboratory Technician,2,Single,23,23,39,30,1,1,2,Yes,8,8,3,4,Yes
+1678,24,Male,Sales,Sales Representative,1,Single,0,0,0,83,2,4,4,No,11,4,4,3,No
+1679,48,Male,Human Resources,Manager,1,Single,0,1,1,190,4,2,1,No,14,6,1,3,No
+1680,59,Male,Human Resources,Manager,5,Divorced,22,20,41,34,4,3,4,Yes,1,1,0,3,No
+1681,29,Male,Research & Development,Healthcare Representative,3,Married,6,6,9,199,3,4,3,No,2,7,6,3,No
+1682,50,Male,Research & Development,Laboratory Technician,4,Married,15,7,30,90,3,4,1,Yes,16,3,0,4,No
+1683,31,Male,Research & Development,Manufacturing Director,5,Divorced,10,0,10,179,4,4,4,Yes,6,7,6,4,Yes
+1684,45,Male,Sales,Manager,3,Divorced,19,13,19,186,2,3,2,No,16,0,6,3,No
+1685,28,Male,Sales,Sales Executive,2,Married,2,2,5,188,4,1,2,No,26,0,1,3,No
+1686,26,Male,Research & Development,Manager,1,Married,5,4,7,24,3,4,4,Yes,10,1,3,3,No
+1687,46,Male,Research & Development,Healthcare Representative,2,Divorced,9,6,13,100,1,4,1,Yes,2,0,6,3,No
+1688,59,Female,Research & Development,Manager,5,Single,17,0,40,160,2,4,1,No,16,9,2,3,No
+1689,30,Female,Sales,Manager,2,Divorced,12,1,12,175,2,1,1,No,28,6,3,4,Yes
+1690,39,Male,Research & Development,Research Scientist,3,Single,6,6,14,63,2,2,4,No,10,5,6,3,Yes
+1691,43,Male,Human Resources,Manager,2,Divorced,8,8,9,55,1,1,1,No,11,3,5,4,No
+1692,23,Male,Research & Development,Healthcare Representative,3,Married,3,0,5,199,2,4,3,No,7,4,2,3,Yes
+1693,39,Male,Research & Development,Research Scientist,2,Married,2,2,11,74,3,3,1,No,24,1,4,3,No
+1694,18,Female,Human Resources,Human Resources,2,Divorced,0,1,0,150,1,1,3,Yes,4,5,4,3,Yes
+1695,46,Female,Research & Development,Laboratory Technician,2,Divorced,5,4,20,182,1,1,2,No,15,1,2,3,Yes
+1696,36,Male,Sales,Manager,2,Single,2,2,13,138,4,3,2,Yes,25,9,6,3,No
+1697,30,Male,Human Resources,Human Resources,3,Married,9,4,10,83,2,2,2,Yes,11,9,4,3,No
+1698,32,Male,Sales,Sales Executive,2,Single,12,0,14,38,2,3,1,No,9,3,3,3,Yes
+1699,34,Male,Research & Development,Manager,3,Married,12,4,13,102,1,2,4,No,27,5,3,3,Yes
+1700,51,Male,Sales,Manager,4,Single,13,4,30,37,2,4,1,No,3,4,3,3,Yes
+1701,28,Female,Research & Development,Healthcare Representative,3,Divorced,0,0,6,57,4,3,2,No,12,0,6,3,No
+1702,34,Female,Research & Development,Healthcare Representative,3,Married,0,0,4,33,3,4,1,No,3,3,3,3,Yes
+1703,48,Female,Sales,Manager,5,Married,29,1,29,148,4,4,3,No,28,2,3,3,No
+1704,29,Female,Research & Development,Manager,1,Married,3,1,11,70,4,1,1,No,23,1,5,3,No
+1705,57,Female,Research & Development,Laboratory Technician,5,Divorced,26,17,36,59,2,3,3,No,6,8,2,3,No
+1706,30,Female,Sales,Sales Executive,5,Married,9,8,13,103,2,1,4,Yes,6,5,1,4,No
+1707,44,Male,Research & Development,Manager,2,Divorced,0,1,10,139,4,1,1,No,15,3,4,3,No
+1708,54,Female,Human Resources,Manager,3,Divorced,20,16,22,88,3,3,4,Yes,22,5,5,3,No
+1709,51,Male,Research & Development,Manufacturing Director,4,Single,14,8,34,87,3,3,1,No,14,1,5,3,No
+1710,55,Male,Sales,Sales Representative,1,Married,12,3,37,156,2,1,2,No,9,2,5,3,Yes
+1711,53,Male,Research & Development,Manager,3,Single,7,4,33,171,3,3,4,No,8,9,4,3,No
+1712,47,Male,Sales,Sales Representative,3,Single,21,10,27,20,4,1,2,Yes,19,4,6,3,No
+1713,20,Male,Research & Development,Manager,5,Married,1,1,1,143,1,2,3,No,16,9,0,4,Yes
+1714,36,Female,Research & Development,Manager,1,Married,18,8,19,123,2,1,2,Yes,19,0,1,4,Yes
+1715,29,Male,Sales,Manager,5,Married,5,0,8,81,3,2,4,No,13,1,4,4,Yes
+1716,30,Male,Sales,Sales Representative,5,Married,1,0,9,163,2,4,4,Yes,20,0,2,3,Yes
+1717,55,Male,Sales,Sales Representative,2,Married,2,0,9,123,2,4,4,No,18,2,2,4,No
+1718,50,Male,Research & Development,Healthcare Representative,1,Married,27,14,31,34,2,4,1,Yes,16,4,5,3,Yes
+1719,54,Female,Research & Development,Research Scientist,4,Divorced,13,2,14,149,2,2,1,Yes,12,3,5,3,Yes
+1720,47,Female,Research & Development,Research Scientist,2,Divorced,29,20,30,32,3,2,4,No,2,0,6,3,No
+1721,40,Female,Research & Development,Laboratory Technician,3,Married,22,21,23,187,1,2,2,No,2,8,3,3,No
+1722,30,Male,Research & Development,Manufacturing Director,5,Divorced,12,6,12,58,4,1,1,Yes,3,6,3,3,No
+1723,28,Female,Sales,Sales Representative,4,Divorced,3,3,6,35,1,2,2,No,3,7,5,3,No
+1724,39,Female,Human Resources,Manager,3,Married,12,6,13,44,3,2,3,Yes,23,2,6,3,Yes
+1725,52,Male,Research & Development,Research Scientist,3,Divorced,0,0,29,145,3,2,3,Yes,9,9,6,3,No
+1726,27,Male,Human Resources,Manager,5,Divorced,1,1,4,154,4,1,3,No,26,8,2,3,No
+1727,37,Female,Sales,Sales Executive,3,Married,12,9,15,44,2,2,3,No,27,8,4,3,No
+1728,20,Female,Sales,Sales Executive,4,Married,1,1,3,99,1,2,3,Yes,23,8,3,3,No
+1729,39,Male,Sales,Sales Executive,2,Married,14,7,14,36,1,4,3,Yes,27,3,2,3,Yes
+1730,24,Female,Research & Development,Healthcare Representative,3,Divorced,0,0,1,51,3,3,1,No,8,7,2,4,No
+1731,34,Male,Research & Development,Healthcare Representative,5,Married,11,6,17,85,4,4,4,Yes,3,8,0,3,No
+1732,25,Female,Research & Development,Laboratory Technician,4,Married,1,0,2,75,4,1,3,No,27,9,0,3,Yes
+1733,23,Male,Sales,Sales Representative,5,Married,1,0,3,171,4,4,1,No,29,5,2,3,No
+1734,50,Male,Research & Development,Manager,5,Married,23,11,23,160,1,4,3,No,10,3,3,3,No
+1735,56,Female,Human Resources,Human Resources,4,Divorced,32,19,36,31,3,1,2,No,12,3,3,3,Yes
+1736,60,Female,Research & Development,Manager,4,Married,31,2,34,154,3,2,3,No,9,0,1,3,No
+1737,43,Female,Research & Development,Research Scientist,2,Single,16,16,25,43,1,4,4,No,25,5,6,3,No
+1738,28,Male,Research & Development,Manager,4,Married,7,5,11,38,2,2,2,No,6,6,5,3,No
+1739,18,Male,Research & Development,Laboratory Technician,2,Married,0,1,0,128,4,3,4,Yes,20,3,0,3,Yes
+1740,48,Female,Research & Development,Research Scientist,4,Divorced,10,3,21,22,4,3,2,No,19,4,4,3,No
+1741,42,Female,Sales,Sales Executive,4,Single,15,11,23,196,2,2,2,No,17,3,1,3,No
+1742,43,Female,Sales,Sales Executive,2,Divorced,4,0,17,78,1,3,1,No,10,5,2,4,No
+1743,30,Female,Sales,Manager,5,Single,4,4,13,146,4,3,3,No,3,2,1,3,No
+1744,26,Female,Research & Development,Laboratory Technician,2,Married,2,0,4,45,1,3,3,Yes,27,9,0,3,Yes
+1745,48,Male,Sales,Sales Executive,5,Single,23,23,25,30,1,4,4,No,7,9,2,4,No
+1746,52,Male,Research & Development,Research Scientist,3,Married,12,5,30,173,4,1,3,No,10,0,6,3,No
+1747,42,Male,Sales,Sales Executive,3,Married,5,5,13,126,4,1,4,No,24,2,6,3,No
+1748,51,Male,Sales,Sales Executive,5,Married,20,19,33,165,1,3,2,Yes,23,2,6,3,No
+1749,37,Male,Human Resources,Human Resources,5,Divorced,13,2,14,180,3,1,2,No,23,4,2,3,No
+1750,18,Male,Research & Development,Healthcare Representative,4,Married,0,1,1,172,3,3,1,No,6,5,2,3,No
+1751,34,Female,Sales,Sales Executive,5,Married,11,7,12,29,3,4,3,No,11,7,4,3,Yes
+1752,53,Male,Sales,Sales Executive,5,Single,10,3,11,36,4,4,3,No,27,1,5,3,No
+1753,39,Male,Sales,Sales Executive,4,Married,14,7,19,169,3,3,1,No,13,3,6,3,No
+1754,58,Male,Research & Development,Manager,4,Single,23,5,29,105,3,4,1,Yes,17,3,1,3,No
+1755,28,Male,Research & Development,Research Scientist,2,Divorced,2,1,7,76,4,2,2,No,21,5,3,3,Yes
+1756,26,Female,Sales,Sales Executive,5,Divorced,3,1,6,70,1,4,3,Yes,14,2,3,3,Yes
+1757,26,Male,Research & Development,Laboratory Technician,5,Single,4,1,7,83,4,1,4,Yes,13,1,2,3,No
+1758,23,Male,Research & Development,Research Scientist,1,Divorced,0,0,2,127,4,2,4,No,3,5,4,3,No
+1759,43,Male,Sales,Manager,3,Single,8,6,8,150,2,4,3,Yes,25,3,2,3,No
+1760,31,Male,Research & Development,Manager,2,Married,11,6,11,71,1,1,2,No,9,9,6,3,No
+1761,34,Female,Research & Development,Manufacturing Director,1,Single,11,8,14,74,4,3,2,No,16,2,6,3,No
+1762,37,Male,Research & Development,Research Scientist,2,Single,1,0,1,178,2,2,2,Yes,16,8,6,3,Yes
+1763,28,Male,Research & Development,Healthcare Representative,4,Divorced,7,4,8,189,3,4,4,Yes,12,9,4,3,No
+1764,50,Male,Sales,Manager,5,Single,11,4,30,93,2,4,3,No,14,2,3,3,No
+1765,38,Male,Research & Development,Manufacturing Director,5,Married,9,2,11,167,3,1,1,No,15,5,4,4,Yes
+1766,59,Male,Sales,Manager,4,Divorced,39,6,39,86,2,3,4,No,6,3,3,3,No
+1767,25,Female,Research & Development,Manager,2,Divorced,3,1,6,129,1,4,1,No,18,0,6,3,No
+1768,21,Female,Research & Development,Manufacturing Director,2,Married,0,1,4,186,3,2,1,No,26,5,5,3,Yes
+1769,48,Female,Sales,Manager,4,Married,18,7,25,172,4,1,2,Yes,26,3,3,3,No
+1770,41,Female,Sales,Sales Representative,2,Single,0,1,16,74,3,1,1,Yes,9,6,0,3,Yes
+1771,50,Male,Human Resources,Manager,1,Married,6,5,19,157,2,2,3,No,14,4,4,3,No
+1772,33,Female,Sales,Sales Executive,5,Married,4,3,6,30,1,1,3,No,10,8,2,3,No
+1773,38,Male,Sales,Sales Executive,5,Married,7,1,8,162,2,3,4,No,5,5,4,3,No
+1774,43,Male,Research & Development,Manufacturing Director,2,Married,0,1,2,61,3,3,3,No,1,6,1,4,No
+1775,28,Male,Research & Development,Healthcare Representative,1,Married,4,3,4,76,4,2,2,Yes,7,7,1,3,No
+1776,22,Female,Research & Development,Laboratory Technician,1,Single,4,1,4,90,2,1,1,No,9,0,4,3,No
+1777,59,Male,Sales,Sales Executive,1,Married,24,2,37,176,2,4,2,No,17,4,1,3,Yes
+1778,18,Male,Research & Development,Research Scientist,3,Married,0,0,0,45,4,1,2,No,7,0,4,3,No
+1779,47,Male,Sales,Sales Executive,3,Married,17,1,20,179,2,2,1,Yes,4,0,2,4,No
+1780,30,Male,Research & Development,Research Scientist,2,Divorced,8,1,9,101,2,4,1,No,26,2,6,3,No
+1781,52,Male,Human Resources,Human Resources,2,Divorced,32,26,34,43,3,4,3,No,1,9,4,3,No
+1782,52,Male,Research & Development,Manufacturing Director,5,Married,14,0,20,142,3,2,4,Yes,8,8,4,4,No
+1783,51,Female,Research & Development,Manufacturing Director,2,Married,6,0,31,178,3,1,3,No,2,0,2,3,Yes
+1784,46,Male,Research & Development,Manufacturing Director,4,Single,7,6,11,140,2,1,4,No,4,5,1,3,No
+1785,42,Female,Sales,Sales Representative,4,Single,9,5,10,116,2,4,3,Yes,19,2,1,3,Yes
+1786,46,Male,Research & Development,Manufacturing Director,2,Single,4,1,13,39,3,2,1,No,17,6,5,3,No
+1787,54,Female,Research & Development,Manager,5,Single,17,17,36,81,4,1,2,No,15,7,0,3,No
+1788,23,Female,Research & Development,Laboratory Technician,1,Married,3,1,6,74,4,2,1,No,17,9,4,3,Yes
+1789,22,Male,Research & Development,Manufacturing Director,3,Divorced,2,1,4,180,3,2,1,Yes,24,3,0,4,No
+1790,27,Male,Sales,Sales Executive,1,Married,7,3,9,121,2,4,3,No,4,5,2,3,Yes
+1791,49,Female,Research & Development,Research Scientist,4,Married,29,17,30,160,2,1,3,No,11,5,2,4,No
+1792,57,Male,Research & Development,Manufacturing Director,3,Single,26,15,27,99,1,4,2,No,5,1,5,3,No
+1793,46,Male,Sales,Manager,1,Divorced,4,2,26,77,1,2,1,No,3,1,6,3,No
+1794,54,Female,Sales,Sales Executive,5,Single,7,3,18,145,3,1,4,No,13,5,5,3,No
+1795,50,Female,Sales,Sales Executive,4,Divorced,8,7,32,81,1,4,2,No,12,7,1,3,Yes
+1796,48,Male,Research & Development,Healthcare Representative,3,Single,12,7,14,182,1,1,4,No,25,7,1,3,No
+1797,26,Male,Research & Development,Manager,5,Married,0,0,2,171,1,3,1,Yes,16,0,6,4,Yes
+1798,43,Female,Research & Development,Research Scientist,2,Married,4,3,9,161,4,4,2,No,21,3,0,3,Yes
+1799,20,Male,Research & Development,Manufacturing Director,5,Divorced,0,1,1,129,1,2,3,No,19,7,6,3,No
+1800,23,Male,Human Resources,Human Resources,4,Divorced,4,4,5,28,4,1,3,No,26,4,3,3,No
+1801,37,Female,Research & Development,Research Scientist,1,Married,7,3,17,113,3,3,4,No,13,3,6,3,No
+1802,33,Female,Sales,Manager,3,Divorced,9,5,12,78,4,1,4,No,20,8,1,3,No
+1803,20,Male,Research & Development,Manager,4,Married,1,0,2,95,3,3,3,No,26,7,6,4,No
+1804,29,Male,Sales,Manager,5,Married,5,4,7,145,1,1,3,No,24,6,3,3,No
+1805,31,Male,Sales,Manager,5,Divorced,11,1,12,148,1,1,3,No,18,9,2,3,No
+1806,19,Male,Sales,Sales Representative,2,Divorced,1,1,1,120,3,2,4,No,9,7,3,3,Yes
+1807,43,Female,Research & Development,Manager,3,Single,18,1,19,92,4,3,3,No,2,2,6,3,No
+1808,36,Male,Research & Development,Manufacturing Director,1,Single,11,10,17,172,4,1,3,No,15,2,1,3,Yes
+1809,45,Female,Research & Development,Healthcare Representative,3,Married,9,9,11,109,1,2,2,No,10,0,2,4,No
+1810,50,Male,Sales,Sales Executive,4,Single,30,29,33,75,4,3,3,No,5,0,2,3,No
+1811,41,Female,Sales,Manager,5,Married,15,4,17,109,3,1,4,No,22,7,5,3,No
+1812,21,Male,Research & Development,Manufacturing Director,4,Single,1,0,2,44,4,3,1,No,25,3,6,4,Yes
+1813,20,Female,Sales,Manager,5,Single,0,0,3,82,3,1,2,No,13,8,5,3,Yes
+1814,45,Male,Research & Development,Laboratory Technician,2,Divorced,5,4,15,28,2,2,4,Yes,19,3,0,3,No
+1815,53,Male,Research & Development,Healthcare Representative,2,Married,29,8,29,114,3,1,3,No,26,3,5,3,No
+1816,25,Male,Research & Development,Healthcare Representative,1,Married,2,0,6,94,2,3,4,No,13,3,1,3,Yes
+1817,49,Female,Sales,Manager,1,Single,19,4,32,55,4,3,4,Yes,12,4,4,3,No
+1818,36,Male,Research & Development,Research Scientist,2,Single,7,0,17,51,3,3,1,No,21,3,0,3,No
+1819,27,Male,Research & Development,Laboratory Technician,4,Single,1,0,4,84,1,1,1,No,22,8,6,3,Yes
+1820,57,Male,Research & Development,Manufacturing Director,2,Single,29,18,39,59,1,3,4,No,13,9,0,3,No
+1821,23,Male,Research & Development,Healthcare Representative,4,Divorced,5,3,5,34,1,3,2,No,3,0,5,4,No
+1822,35,Male,Research & Development,Research Scientist,4,Single,8,5,13,109,2,1,1,No,3,8,0,3,No
+1823,32,Male,Research & Development,Laboratory Technician,2,Single,14,8,14,82,3,3,4,Yes,10,4,1,3,No
+1824,49,Female,Research & Development,Manager,5,Married,28,25,32,140,1,3,1,Yes,27,7,0,3,Yes
+1825,50,Male,Research & Development,Healthcare Representative,1,Divorced,8,2,30,102,1,3,2,No,22,0,1,4,Yes
+1826,47,Male,Research & Development,Research Scientist,5,Married,0,1,4,140,4,2,3,No,25,3,0,3,No
+1827,31,Male,Research & Development,Research Scientist,3,Single,11,5,14,132,3,3,3,No,12,5,5,3,No
+1828,21,Male,Sales,Manager,1,Married,1,0,3,77,3,4,1,Yes,6,8,3,3,No
+1829,19,Male,Sales,Manager,4,Divorced,1,1,2,96,2,3,3,Yes,8,3,3,3,Yes
+1830,58,Female,Research & Development,Manufacturing Director,2,Married,14,3,20,87,2,1,2,No,8,3,4,3,No
+1831,33,Male,Research & Development,Manager,5,Divorced,11,11,16,87,3,2,2,Yes,15,3,5,3,Yes
+1832,20,Female,Human Resources,Manager,4,Married,1,0,1,26,2,3,3,No,27,7,4,3,No
+1833,48,Male,Research & Development,Manager,1,Single,3,3,7,172,4,1,1,Yes,23,3,3,3,Yes
+1834,22,Female,Research & Development,Healthcare Representative,1,Married,3,2,3,44,4,1,3,No,25,5,6,4,No
+1835,30,Male,Sales,Sales Representative,4,Married,11,4,11,164,4,4,4,No,17,1,1,3,No
+1836,25,Female,Research & Development,Manager,1,Married,7,7,7,167,2,3,3,Yes,4,2,4,3,No
+1837,51,Male,Research & Development,Manufacturing Director,5,Married,22,2,29,155,2,2,2,No,25,0,3,4,No
+1838,51,Male,Research & Development,Manufacturing Director,4,Single,0,0,7,155,1,2,4,No,13,0,3,3,Yes
+1839,60,Male,Human Resources,Human Resources,5,Married,16,9,33,94,1,1,3,No,14,0,4,4,Yes
+1840,18,Male,Human Resources,Human Resources,2,Married,0,0,1,51,2,1,4,Yes,11,0,3,3,No
+1841,35,Female,Sales,Sales Executive,1,Single,10,8,16,22,1,3,1,No,8,3,0,3,No
+1842,24,Male,Research & Development,Healthcare Representative,4,Divorced,2,1,5,129,4,1,1,No,27,9,4,3,No
+1843,20,Male,Research & Development,Research Scientist,2,Married,2,2,2,198,3,3,1,Yes,17,1,0,3,No
+1844,37,Female,Sales,Manager,4,Single,13,2,19,27,3,4,2,No,10,3,6,3,No
+1845,27,Female,Human Resources,Manager,4,Divorced,1,1,1,27,4,2,1,Yes,4,5,5,3,No
+1846,59,Female,Sales,Sales Representative,4,Married,35,13,35,183,3,1,3,No,29,8,5,3,No
+1847,53,Male,Research & Development,Manager,4,Divorced,1,1,22,183,4,1,3,No,22,5,3,3,No
+1848,24,Male,Research & Development,Manager,5,Married,0,1,5,150,4,2,2,No,21,6,1,3,Yes
+1849,19,Female,Research & Development,Manufacturing Director,1,Single,1,0,2,67,4,1,4,No,14,9,2,4,No
+1850,45,Female,Research & Development,Healthcare Representative,5,Married,16,1,26,172,2,4,4,Yes,3,0,1,4,Yes
+1851,21,Male,Research & Development,Laboratory Technician,5,Married,1,0,2,142,1,1,3,No,19,7,6,3,Yes
+1852,23,Female,Sales,Manager,2,Single,3,1,5,161,4,4,3,No,5,0,5,4,No
+1853,34,Male,Research & Development,Research Scientist,4,Married,10,8,11,27,1,1,2,Yes,22,7,5,3,No
+1854,26,Female,Sales,Sales Representative,4,Divorced,2,1,8,127,1,1,4,No,1,3,4,3,Yes
+1855,34,Male,Sales,Manager,4,Married,16,14,16,53,3,1,3,No,28,0,0,3,No
+1856,50,Male,Sales,Sales Executive,4,Divorced,0,1,21,141,1,1,1,No,5,9,0,3,No
+1857,42,Female,Research & Development,Research Scientist,2,Married,24,20,25,90,4,3,2,No,8,9,5,3,No
+1858,19,Female,Research & Development,Healthcare Representative,1,Married,1,0,1,37,4,4,4,Yes,6,6,6,3,No
+1859,31,Male,Sales,Manager,4,Single,9,1,11,199,3,3,3,No,18,5,5,4,No
+1860,26,Female,Human Resources,Human Resources,4,Single,4,0,9,161,1,2,2,Yes,8,9,2,3,No
+1861,52,Male,Research & Development,Manager,3,Married,0,1,15,60,1,1,1,No,2,5,0,3,No
+1862,58,Male,Research & Development,Manager,4,Married,7,2,40,26,1,1,1,Yes,13,3,1,3,Yes
+1863,31,Male,Sales,Sales Representative,2,Divorced,7,3,7,73,1,4,4,No,29,0,6,3,No
+1864,39,Female,Research & Development,Manufacturing Director,4,Single,20,9,22,74,4,1,1,No,4,7,4,3,No
+1865,29,Female,Research & Development,Healthcare Representative,3,Divorced,4,1,12,99,2,1,2,No,24,4,3,3,Yes
+1866,41,Male,Research & Development,Healthcare Representative,1,Married,22,14,24,107,4,4,4,No,18,1,3,3,No
+1867,34,Female,Sales,Sales Executive,5,Married,13,0,16,53,1,2,2,No,14,7,0,3,No
+1868,47,Male,Research & Development,Manager,4,Married,16,4,20,37,4,2,1,Yes,28,5,4,4,No
+1869,57,Male,Sales,Sales Representative,2,Married,23,10,31,95,4,2,1,Yes,8,8,5,3,Yes
+1870,52,Male,Sales,Sales Representative,4,Single,16,15,32,171,1,2,4,No,10,2,3,3,No
+1871,39,Male,Sales,Manager,2,Single,8,7,20,121,1,2,2,No,7,8,4,3,No
+1872,31,Male,Human Resources,Manager,1,Married,12,5,13,102,1,3,3,No,27,9,6,3,Yes
+1873,33,Male,Research & Development,Healthcare Representative,2,Married,7,5,12,88,1,3,3,No,23,8,2,3,Yes
+1874,55,Female,Sales,Sales Representative,1,Married,19,19,38,153,2,1,3,No,25,3,3,3,Yes
+1875,59,Female,Sales,Sales Executive,4,Married,37,35,41,152,3,1,2,Yes,13,4,2,3,No
+1876,22,Female,Research & Development,Manufacturing Director,5,Married,1,1,3,31,2,2,3,No,13,9,3,3,No
+1877,56,Male,Research & Development,Manager,4,Single,36,28,36,141,2,4,2,Yes,13,3,0,4,No
+1878,25,Female,Sales,Sales Representative,5,Married,7,6,7,58,3,3,1,Yes,22,4,3,3,No
+1879,59,Female,Sales,Sales Executive,2,Divorced,33,6,40,159,1,1,2,No,9,6,5,3,No
+1880,25,Female,Sales,Sales Representative,3,Married,7,2,7,188,1,1,2,No,9,6,3,3,No
+1881,18,Male,Sales,Sales Executive,2,Single,0,0,0,110,2,4,3,No,28,9,4,4,Yes
+1882,32,Male,Research & Development,Manager,3,Divorced,5,0,10,121,3,1,1,Yes,3,1,4,3,No
+1883,31,Male,Sales,Sales Representative,4,Divorced,3,2,4,146,3,4,3,No,6,2,2,3,Yes
+1884,54,Male,Sales,Sales Representative,2,Married,28,7,29,137,2,2,1,No,7,8,3,3,No
+1885,48,Female,Human Resources,Human Resources,3,Single,16,4,20,163,4,2,3,No,18,4,1,3,No
+1886,37,Male,Sales,Sales Executive,4,Divorced,4,1,5,112,2,4,3,Yes,1,1,5,4,No
+1887,38,Male,Research & Development,Research Scientist,3,Single,11,1,16,132,2,2,4,Yes,12,6,3,4,Yes
+1888,40,Female,Research & Development,Healthcare Representative,3,Divorced,20,17,23,47,2,2,3,No,7,7,2,4,Yes
+1889,30,Male,Research & Development,Research Scientist,4,Divorced,6,3,7,61,4,2,1,No,22,8,2,3,No
+1890,29,Female,Human Resources,Manager,1,Single,8,6,12,106,3,4,3,Yes,16,1,6,3,No
+1891,39,Male,Sales,Manager,1,Married,6,0,22,24,1,2,1,No,14,4,3,4,No
+1892,51,Female,Sales,Manager,3,Married,7,6,30,35,4,4,2,No,28,7,6,3,Yes
+1893,34,Male,Sales,Sales Executive,5,Married,8,8,9,20,2,1,1,Yes,14,2,0,3,Yes
+1894,29,Male,Research & Development,Manager,2,Single,10,7,12,65,2,1,3,No,19,1,3,3,No
+1895,59,Male,Sales,Sales Representative,4,Married,13,1,39,103,4,3,1,No,20,1,1,3,No
+1896,38,Male,Research & Development,Healthcare Representative,3,Single,7,2,14,113,3,2,2,No,29,9,0,3,No
+1897,30,Male,Research & Development,Research Scientist,2,Married,8,7,13,63,4,2,2,Yes,18,3,2,3,No
+1898,43,Male,Research & Development,Healthcare Representative,3,Divorced,15,12,20,161,3,3,4,No,1,8,1,3,No
+1899,18,Male,Research & Development,Laboratory Technician,3,Married,0,0,1,171,2,1,2,No,9,7,6,3,Yes
+1900,51,Male,Research & Development,Healthcare Representative,5,Married,17,0,25,32,4,3,3,No,1,1,6,3,Yes
+1901,47,Male,Research & Development,Manager,2,Married,13,2,13,62,1,1,2,Yes,13,6,0,3,Yes
+1902,32,Male,Sales,Sales Representative,2,Married,8,1,14,33,4,1,4,Yes,24,5,6,3,No
+1903,59,Male,Sales,Manager,1,Divorced,33,6,42,106,3,2,3,No,4,0,5,3,No
+1904,31,Female,Research & Development,Healthcare Representative,3,Single,9,8,11,180,2,3,3,No,5,7,5,3,No
+1905,55,Male,Sales,Sales Representative,3,Divorced,33,6,33,94,4,1,3,No,5,1,0,3,No
+1906,45,Male,Human Resources,Manager,2,Divorced,19,15,28,138,1,1,3,No,6,7,3,3,Yes
+1907,25,Female,Research & Development,Laboratory Technician,5,Divorced,0,1,8,98,3,2,2,Yes,16,0,6,3,No
+1908,39,Female,Research & Development,Manager,3,Married,20,4,20,44,1,1,1,No,24,5,3,3,No
+1909,57,Female,Sales,Sales Executive,1,Married,7,0,18,171,3,3,3,No,8,5,1,3,No
+1910,45,Female,Research & Development,Manufacturing Director,5,Single,6,1,18,184,3,2,2,No,12,8,6,3,No
+1911,40,Female,Research & Development,Healthcare Representative,4,Married,11,7,18,198,2,2,4,No,24,5,2,3,No
+1912,44,Male,Research & Development,Healthcare Representative,2,Married,12,4,15,112,1,3,1,No,16,2,5,3,No
+1913,22,Female,Research & Development,Manufacturing Director,1,Divorced,0,0,2,193,3,1,2,No,15,1,0,3,Yes
+1914,50,Female,Research & Development,Research Scientist,4,Married,19,18,19,34,1,4,2,Yes,29,6,0,3,Yes
+1915,58,Female,Sales,Sales Executive,4,Divorced,19,1,41,160,3,2,1,Yes,8,3,5,3,Yes
+1916,42,Female,Sales,Manager,5,Single,18,8,19,184,4,1,1,No,7,9,6,4,No
+1917,41,Female,Sales,Sales Representative,3,Single,23,0,23,81,2,1,1,No,23,4,2,3,Yes
+1918,58,Female,Research & Development,Research Scientist,3,Divorced,10,9,10,119,3,4,1,Yes,8,2,5,3,Yes
+1919,52,Male,Human Resources,Manager,5,Married,17,14,27,182,4,4,4,No,25,3,5,3,No
+1920,31,Female,Sales,Sales Representative,2,Married,10,5,11,189,3,4,4,Yes,27,0,0,3,No
+1921,60,Male,Human Resources,Human Resources,3,Married,40,26,41,108,1,4,4,No,7,1,6,3,No
+1922,47,Male,Sales,Sales Executive,3,Married,4,0,16,34,1,3,4,No,6,9,0,3,No
+1923,47,Male,Research & Development,Research Scientist,2,Married,5,4,19,192,4,1,3,No,18,4,5,3,No
+1924,32,Male,Sales,Sales Representative,4,Married,5,2,11,150,4,2,1,No,1,0,0,3,No
+1925,52,Male,Research & Development,Healthcare Representative,4,Married,21,16,31,63,1,3,1,No,25,7,4,3,No
+1926,36,Male,Research & Development,Manufacturing Director,1,Single,4,4,9,38,3,3,4,No,12,4,0,3,No
+1927,34,Female,Research & Development,Research Scientist,1,Married,15,10,15,173,3,2,3,Yes,8,8,4,3,Yes
+1928,60,Female,Sales,Sales Executive,1,Married,7,2,36,100,2,1,2,No,3,5,5,3,Yes
+1929,50,Female,Research & Development,Healthcare Representative,5,Divorced,22,19,30,44,1,4,1,Yes,11,0,1,3,No
+1930,53,Male,Sales,Sales Executive,2,Single,16,0,31,187,2,3,3,No,6,7,1,3,No
+1931,42,Female,Sales,Sales Executive,3,Single,7,1,10,63,1,3,2,No,19,1,6,3,No
+1932,19,Male,Research & Development,Healthcare Representative,4,Single,0,1,1,187,4,2,3,No,27,0,6,3,No
+1933,40,Male,Sales,Sales Executive,2,Divorced,6,1,11,33,3,2,2,Yes,22,9,6,3,Yes
+1934,26,Male,Sales,Sales Representative,1,Divorced,6,1,6,72,3,4,4,Yes,24,7,2,3,No
+1935,48,Female,Research & Development,Healthcare Representative,5,Married,29,23,31,165,3,2,1,No,16,7,3,3,Yes
+1936,30,Female,Human Resources,Manager,3,Single,12,5,12,113,2,4,4,No,3,5,5,3,No
+1937,38,Male,Research & Development,Healthcare Representative,1,Single,1,1,19,178,4,3,3,No,21,1,5,3,Yes
+1938,40,Male,Research & Development,Research Scientist,2,Divorced,5,5,14,179,4,4,1,No,6,1,1,3,No
+1939,44,Female,Sales,Sales Representative,3,Single,24,10,25,140,3,2,3,No,23,5,6,3,No
+1940,35,Female,Research & Development,Manager,1,Single,7,3,7,155,3,2,1,Yes,14,2,2,3,No
+1941,25,Male,Research & Development,Healthcare Representative,4,Married,0,1,0,186,3,1,4,Yes,2,7,5,3,Yes
+1942,48,Female,Sales,Sales Executive,4,Married,10,8,27,128,4,3,3,No,24,8,4,4,No
+1943,54,Male,Research & Development,Research Scientist,3,Married,18,15,32,37,2,1,3,No,12,1,6,4,No
+1944,21,Female,Research & Development,Manager,3,Married,0,1,3,192,4,2,3,Yes,2,9,0,3,No
+1945,48,Male,Sales,Sales Representative,1,Married,28,4,31,77,3,1,1,No,5,8,1,3,No
+1946,29,Male,Research & Development,Laboratory Technician,5,Married,1,1,9,185,4,4,2,No,13,6,1,4,No
+1947,19,Female,Sales,Manager,2,Married,0,0,2,115,3,2,3,No,5,1,0,3,No
+1948,28,Male,Research & Development,Manufacturing Director,4,Single,8,5,8,180,3,3,2,No,8,2,4,4,No
+1949,58,Female,Sales,Sales Representative,3,Married,10,8,34,89,2,4,4,No,3,3,6,3,No
+1950,42,Male,Research & Development,Manufacturing Director,1,Married,9,0,18,191,4,3,3,No,29,6,2,3,No
+1951,50,Male,Research & Development,Manufacturing Director,3,Married,24,19,24,88,3,4,4,No,12,7,6,3,No
+1952,25,Female,Research & Development,Healthcare Representative,5,Married,2,1,4,22,1,2,2,No,10,6,4,3,No
+1953,27,Male,Research & Development,Manager,5,Divorced,4,0,4,93,3,1,4,No,7,8,3,4,No
+1954,36,Male,Sales,Sales Representative,5,Married,4,2,19,95,3,3,1,No,26,6,6,3,Yes
+1955,45,Male,Human Resources,Human Resources,4,Divorced,5,2,17,104,1,2,3,Yes,25,8,0,3,Yes
+1956,59,Male,Research & Development,Research Scientist,5,Single,7,1,21,149,1,4,4,Yes,28,7,6,3,No
+1957,42,Male,Sales,Sales Representative,2,Married,16,12,18,76,4,4,1,No,5,9,0,3,Yes
+1958,29,Male,Sales,Sales Executive,3,Divorced,8,7,11,55,1,1,4,No,17,5,2,3,No
+1959,21,Male,Research & Development,Laboratory Technician,5,Married,1,1,4,61,2,2,3,Yes,13,6,1,3,No
+1960,26,Male,Research & Development,Manufacturing Director,1,Divorced,6,6,6,74,3,3,4,No,2,8,1,4,No
+1961,41,Male,Research & Development,Laboratory Technician,4,Married,21,11,23,49,2,1,3,Yes,10,4,1,3,No
+1962,44,Female,Research & Development,Laboratory Technician,1,Divorced,24,19,27,88,2,1,1,No,5,8,4,3,Yes
+1963,49,Female,Sales,Sales Representative,3,Married,23,10,26,135,1,1,2,No,22,1,4,3,Yes
+1964,18,Female,Research & Development,Manufacturing Director,4,Married,0,1,1,62,1,1,4,Yes,28,0,3,3,No
+1965,22,Male,Research & Development,Healthcare Representative,3,Single,4,2,4,111,2,2,2,No,24,5,5,4,No
+1966,41,Male,Human Resources,Manager,2,Married,1,0,19,161,1,1,3,No,10,9,2,3,Yes
+1967,30,Male,Research & Development,Research Scientist,3,Married,10,5,11,152,4,2,3,No,22,4,4,3,No
+1968,48,Male,Research & Development,Healthcare Representative,3,Married,15,15,21,56,2,2,4,No,25,9,6,3,No
+1969,34,Female,Sales,Sales Representative,5,Married,13,2,14,72,1,2,4,No,25,0,6,4,No
+1970,43,Male,Research & Development,Manager,1,Single,0,1,4,67,1,1,2,No,24,0,3,4,No
+1971,54,Male,Sales,Sales Executive,3,Married,36,7,37,52,1,4,3,No,20,6,5,3,Yes
+1972,55,Male,Sales,Sales Representative,3,Divorced,34,21,34,114,4,4,3,Yes,27,0,2,3,No
+1973,50,Female,Sales,Sales Representative,3,Married,22,22,26,30,3,4,1,Yes,17,5,6,3,No
+1974,43,Female,Sales,Sales Executive,3,Divorced,23,18,26,36,1,4,2,No,15,3,5,3,No
+1975,51,Female,Research & Development,Research Scientist,1,Divorced,10,9,11,124,4,4,2,No,21,6,5,4,No
+1976,52,Male,Sales,Manager,5,Married,13,8,26,27,1,3,2,Yes,29,5,0,3,No
+1977,32,Male,Sales,Manager,4,Married,1,1,11,136,2,2,1,Yes,21,9,2,3,No
+1978,43,Male,Sales,Sales Executive,4,Married,5,1,20,44,2,3,3,No,12,3,1,3,No
+1979,30,Male,Human Resources,Manager,2,Divorced,12,5,12,27,1,4,2,No,11,0,5,3,Yes
+1980,56,Male,Research & Development,Healthcare Representative,4,Married,33,20,39,128,1,4,1,No,28,7,0,3,No
+1981,49,Female,Sales,Sales Representative,3,Married,4,2,21,169,4,3,4,No,7,0,0,3,Yes
+1982,46,Male,Research & Development,Manager,1,Single,27,17,27,196,2,3,2,No,18,3,0,3,No
+1983,30,Male,Research & Development,Research Scientist,5,Single,4,3,11,183,3,4,2,Yes,29,2,2,4,Yes
+1984,35,Male,Sales,Sales Executive,2,Married,13,8,18,145,4,4,3,No,27,2,5,3,No
+1985,26,Female,Research & Development,Healthcare Representative,5,Divorced,0,1,7,113,3,1,4,No,21,8,3,3,No
+1986,55,Male,Research & Development,Laboratory Technician,3,Married,5,0,13,21,4,1,3,No,14,9,6,3,No
+1987,22,Male,Research & Development,Healthcare Representative,1,Married,1,1,2,71,2,3,1,No,4,5,2,3,No
+1988,26,Female,Sales,Sales Executive,1,Married,3,3,5,148,2,4,2,Yes,5,7,0,3,No
+1989,30,Male,Research & Development,Healthcare Representative,2,Married,3,2,12,188,2,4,1,Yes,23,3,0,3,No
+1990,48,Male,Research & Development,Healthcare Representative,1,Married,3,1,24,182,4,1,3,Yes,16,3,6,3,Yes
+1991,37,Female,Research & Development,Manager,5,Single,4,1,5,74,2,2,3,Yes,29,6,5,3,Yes
+1992,34,Male,Sales,Manager,1,Divorced,8,2,15,175,4,3,3,Yes,9,7,6,3,No
+1993,25,Male,Research & Development,Research Scientist,1,Married,5,3,5,108,2,4,1,No,23,4,6,3,No
+1994,50,Female,Research & Development,Healthcare Representative,1,Single,12,4,30,104,4,3,2,No,4,4,6,3,No
+1995,31,Male,Sales,Manager,1,Married,13,9,13,95,3,2,3,No,21,1,6,3,No
+1996,25,Female,Research & Development,Research Scientist,4,Divorced,1,1,1,129,4,2,1,No,4,0,4,4,Yes
+1997,32,Male,Sales,Sales Representative,3,Married,0,0,4,168,4,1,1,No,17,3,6,3,No
+1998,47,Female,Research & Development,Manufacturing Director,1,Single,21,19,29,106,3,2,1,No,3,2,4,3,No
+1999,45,Female,Sales,Manager,5,Divorced,23,9,26,116,4,2,3,No,27,1,0,4,No
+2000,33,Female,Research & Development,Healthcare Representative,3,Single,10,9,13,78,1,4,3,No,7,2,6,3,No
+2001,25,Female,Sales,Sales Executive,2,Divorced,7,4,8,115,4,4,3,Yes,25,5,2,3,No
+2002,41,Female,Research & Development,Laboratory Technician,1,Single,5,2,15,141,3,2,4,No,8,6,3,3,No
+2003,35,Male,Sales,Manager,4,Married,16,6,18,195,3,3,3,No,14,9,6,3,No
+2004,22,Male,Sales,Sales Representative,5,Married,2,1,5,177,3,3,4,No,12,5,4,4,No
+2005,55,Male,Sales,Manager,1,Divorced,32,28,36,130,1,4,1,No,22,0,1,3,No
+2006,53,Male,Research & Development,Healthcare Representative,4,Divorced,8,0,13,72,1,1,3,No,23,9,0,3,No
+2007,35,Male,Research & Development,Laboratory Technician,3,Married,5,3,16,73,1,4,2,No,29,2,1,3,Yes
+2008,23,Female,Sales,Sales Representative,5,Divorced,5,4,5,134,4,1,2,No,14,6,5,3,Yes
+2009,59,Male,Research & Development,Laboratory Technician,3,Divorced,25,3,37,143,4,2,2,No,8,9,0,3,No
+2010,59,Male,Research & Development,Laboratory Technician,3,Married,18,10,19,116,4,3,3,Yes,1,5,4,3,No
+2011,58,Female,Sales,Manager,4,Single,24,18,25,159,3,3,1,No,6,9,5,3,No
+2012,60,Male,Human Resources,Human Resources,3,Married,31,23,39,158,1,3,1,No,13,1,4,4,No
+2013,39,Male,Research & Development,Laboratory Technician,1,Married,8,7,11,148,4,4,3,No,10,7,4,3,No
+2014,44,Female,Sales,Manager,4,Divorced,16,3,24,171,4,3,4,No,9,1,5,3,No
+2015,48,Male,Research & Development,Manufacturing Director,5,Single,11,6,27,87,3,1,2,No,16,8,2,3,No
+2016,48,Male,Research & Development,Laboratory Technician,3,Single,27,26,29,114,4,2,2,Yes,3,5,3,4,Yes
+2017,40,Male,Human Resources,Manager,4,Married,15,15,17,29,3,1,3,No,6,3,0,3,No
+2018,40,Female,Research & Development,Laboratory Technician,4,Married,4,2,21,89,1,3,2,Yes,15,2,0,3,No
+2019,49,Male,Research & Development,Healthcare Representative,5,Divorced,21,2,30,162,2,4,1,No,20,8,1,3,No
+2020,54,Male,Sales,Sales Representative,1,Married,3,1,26,39,4,4,3,No,11,2,6,3,No
+2021,60,Male,Research & Development,Healthcare Representative,3,Single,18,15,28,180,2,2,2,No,9,6,2,3,No
+2022,19,Female,Research & Development,Manager,1,Married,0,1,1,99,3,1,4,No,11,3,1,3,No
+2023,23,Female,Research & Development,Research Scientist,4,Single,4,1,5,104,3,1,3,Yes,16,7,3,3,No
+2024,19,Female,Research & Development,Research Scientist,3,Single,0,0,1,182,4,2,2,No,29,2,6,3,No
+2025,38,Male,Sales,Sales Representative,4,Married,19,11,20,107,2,2,4,No,15,1,5,3,No
+2026,35,Female,Research & Development,Manager,4,Married,8,7,12,73,4,3,2,No,28,7,5,3,No
+2027,24,Female,Research & Development,Healthcare Representative,5,Married,5,4,5,98,2,3,1,No,24,1,2,3,Yes
+2028,27,Male,Research & Development,Manufacturing Director,5,Single,5,0,5,141,4,4,2,Yes,9,8,0,3,No
+2029,33,Female,Research & Development,Manager,3,Single,4,4,10,83,1,4,1,No,8,1,2,3,No
+2030,48,Female,Sales,Sales Representative,2,Married,19,8,30,139,3,2,2,Yes,4,3,2,3,No
+2031,31,Male,Research & Development,Healthcare Representative,1,Divorced,6,2,14,190,1,3,1,No,9,3,5,3,Yes
+2032,35,Male,Sales,Manager,3,Married,14,6,14,31,4,2,1,No,21,2,0,4,No
+2033,40,Female,Sales,Sales Executive,2,Married,20,5,21,108,2,4,4,No,15,9,5,3,Yes
+2034,55,Male,Sales,Sales Executive,4,Divorced,29,4,36,163,4,4,1,No,10,7,6,3,No
+2035,39,Male,Sales,Manager,3,Divorced,19,6,19,150,2,3,2,Yes,10,5,2,3,Yes
+2036,51,Male,Research & Development,Manufacturing Director,4,Married,22,11,30,185,3,2,3,No,23,3,5,3,No
+2037,32,Male,Research & Development,Healthcare Representative,3,Divorced,11,4,12,164,2,2,1,Yes,2,2,4,4,No
+2038,27,Female,Research & Development,Laboratory Technician,5,Married,7,6,8,75,2,3,1,No,20,2,0,3,No
+2039,49,Male,Research & Development,Healthcare Representative,4,Married,17,16,19,86,3,2,4,Yes,19,9,4,3,Yes
+2040,53,Male,Research & Development,Healthcare Representative,5,Married,6,4,6,129,4,3,2,No,29,9,3,3,No
+2041,47,Male,Research & Development,Laboratory Technician,4,Married,6,1,20,38,3,3,2,No,21,7,2,3,No
+2042,51,Male,Research & Development,Laboratory Technician,5,Single,25,0,28,160,2,4,4,Yes,16,0,4,3,No
+2043,43,Female,Human Resources,Human Resources,1,Single,22,6,24,196,4,1,3,Yes,16,1,1,3,No
+2044,38,Female,Research & Development,Laboratory Technician,5,Married,20,0,21,131,2,4,3,No,26,0,6,4,No
+2045,52,Female,Sales,Sales Executive,2,Single,1,0,5,113,1,1,4,No,11,6,6,3,No
+2046,24,Male,Research & Development,Manager,2,Divorced,2,1,7,93,3,4,2,Yes,27,2,1,3,No
+2047,47,Female,Sales,Sales Representative,4,Single,19,19,26,43,2,3,1,No,9,0,0,3,No
+2048,51,Male,Sales,Manager,1,Divorced,32,17,34,51,3,2,3,Yes,29,0,5,3,Yes
+2049,39,Male,Human Resources,Manager,5,Single,10,1,20,152,3,1,2,No,3,4,6,3,Yes
+2050,31,Female,Sales,Sales Executive,3,Divorced,13,2,14,152,2,2,4,No,11,2,0,3,No
+2051,40,Male,Research & Development,Manufacturing Director,1,Married,14,11,16,38,1,1,2,No,16,0,2,3,No
+2052,19,Male,Sales,Sales Representative,5,Single,1,0,1,154,2,4,3,Yes,7,5,3,4,Yes
+2053,31,Female,Research & Development,Healthcare Representative,1,Divorced,11,2,11,149,4,2,2,Yes,7,5,3,3,No
+2054,55,Male,Research & Development,Healthcare Representative,3,Married,9,0,29,82,4,3,1,No,19,0,0,3,No
+2055,28,Female,Sales,Manager,3,Single,9,9,9,30,2,1,3,No,5,5,5,3,No
+2056,41,Male,Human Resources,Human Resources,5,Married,9,6,18,181,2,1,1,No,1,3,2,3,No
+2057,54,Male,Sales,Sales Executive,1,Married,25,10,28,134,2,1,4,No,1,1,3,3,No
+2058,55,Female,Research & Development,Manager,5,Married,2,2,33,112,2,2,2,No,5,7,1,3,Yes
+2059,45,Male,Sales,Manager,4,Married,17,3,25,31,1,4,2,Yes,8,8,3,3,No
+2060,55,Male,Sales,Manager,4,Single,18,2,28,35,1,1,3,Yes,23,7,1,4,Yes
+2061,48,Female,Sales,Sales Executive,3,Married,8,7,29,182,3,1,1,No,24,3,1,3,No
+2062,51,Female,Research & Development,Manager,4,Divorced,11,4,11,113,4,4,3,Yes,5,3,4,4,No
+2063,22,Male,Sales,Manager,3,Married,3,2,3,127,4,4,1,No,17,1,1,3,No
+2064,35,Female,Human Resources,Manager,1,Married,11,3,16,45,3,2,1,No,23,8,5,3,No
+2065,58,Male,Research & Development,Laboratory Technician,3,Married,25,23,38,80,4,1,1,No,17,7,3,3,No
+2066,53,Male,Research & Development,Manager,1,Divorced,20,2,26,93,2,1,1,No,22,5,3,3,No
+2067,50,Female,Research & Development,Laboratory Technician,5,Married,10,3,17,105,1,2,3,Yes,5,4,5,3,Yes
+2068,54,Male,Sales,Sales Executive,2,Married,21,19,37,119,3,3,2,No,11,2,6,3,No
+2069,19,Male,Sales,Sales Executive,3,Single,0,0,1,168,3,4,1,No,27,0,1,3,No
+2070,45,Male,Research & Development,Research Scientist,4,Married,4,1,19,78,1,3,3,No,11,1,2,3,Yes
+2071,40,Male,Research & Development,Laboratory Technician,4,Married,17,5,21,188,4,1,4,No,22,2,0,3,No
+2072,50,Female,Research & Development,Laboratory Technician,3,Single,20,19,33,43,1,2,1,No,17,4,1,3,No
+2073,31,Female,Research & Development,Manufacturing Director,1,Single,7,5,13,101,4,2,3,No,12,3,6,3,No
+2074,29,Female,Research & Development,Research Scientist,3,Divorced,0,0,11,41,4,4,4,No,13,7,6,3,No
+2075,25,Male,Sales,Sales Representative,2,Married,7,1,8,96,2,1,4,No,15,0,5,3,Yes
+2076,28,Male,Sales,Sales Executive,1,Single,0,0,2,46,1,1,1,Yes,4,7,1,3,Yes
+2077,49,Female,Sales,Sales Executive,4,Divorced,7,2,19,146,2,2,2,Yes,22,1,5,3,Yes
+2078,57,Male,Sales,Manager,5,Divorced,25,1,26,105,3,3,1,No,24,6,6,3,No
+2079,57,Female,Sales,Sales Executive,5,Single,34,8,35,35,1,4,1,No,6,5,6,4,No
+2080,32,Male,Research & Development,Manufacturing Director,5,Married,10,5,13,148,1,1,1,No,11,3,5,4,Yes
+2081,37,Female,Sales,Manager,2,Married,7,2,19,148,4,1,3,No,14,4,2,3,No
+2082,49,Female,Research & Development,Manager,2,Married,24,24,24,116,4,1,2,No,7,9,3,3,No
+2083,55,Male,Human Resources,Human Resources,5,Married,4,3,25,132,2,2,4,No,18,7,3,3,No
+2084,39,Male,Research & Development,Healthcare Representative,1,Married,7,7,18,144,1,2,4,Yes,23,9,5,4,Yes
+2085,58,Male,Research & Development,Manager,4,Single,36,17,36,193,2,2,4,No,20,1,0,3,No
+2086,22,Male,Research & Development,Healthcare Representative,4,Single,0,1,3,26,4,1,1,No,17,0,5,3,No
+2087,41,Male,Research & Development,Manager,1,Divorced,2,2,10,106,3,3,4,No,25,1,1,3,No
+2088,21,Male,Sales,Manager,5,Married,1,1,1,86,3,1,3,No,14,2,3,3,No
+2089,41,Female,Sales,Sales Representative,5,Single,22,6,24,34,1,4,2,No,9,6,4,3,No
+2090,54,Male,Sales,Manager,5,Divorced,26,4,35,98,2,1,1,No,4,2,6,3,No
+2091,52,Male,Research & Development,Healthcare Representative,4,Single,21,2,30,79,2,4,3,No,12,4,3,3,No
+2092,38,Female,Research & Development,Manager,2,Divorced,6,1,15,43,1,3,2,No,9,7,2,3,Yes
+2093,31,Female,Sales,Sales Representative,1,Divorced,0,0,3,98,2,2,1,Yes,23,7,5,3,No
+2094,33,Male,Sales,Sales Executive,1,Single,1,0,10,196,4,3,4,No,20,5,3,4,No
+2095,39,Male,Human Resources,Human Resources,3,Divorced,12,5,13,78,3,1,1,No,21,9,6,3,No
+2096,35,Male,Sales,Manager,3,Married,5,2,9,58,2,3,2,No,26,5,6,3,No
+2097,30,Female,Sales,Manager,5,Married,12,6,13,51,2,2,2,No,5,9,2,3,Yes
+2098,37,Female,Research & Development,Manufacturing Director,3,Single,11,5,12,186,1,3,2,No,14,6,3,3,Yes
+2099,39,Male,Research & Development,Laboratory Technician,4,Single,21,3,21,84,3,4,2,No,5,8,2,3,No
+2100,25,Female,Sales,Manager,2,Married,4,3,4,117,4,2,2,No,4,1,2,3,No
+2101,53,Male,Sales,Manager,5,Married,10,0,26,136,4,2,2,No,11,0,0,3,No
+2102,26,Male,Research & Development,Manager,2,Single,1,1,5,81,2,3,4,No,28,8,1,3,No
+2103,54,Female,Research & Development,Research Scientist,1,Single,28,24,30,134,3,4,2,No,11,2,2,3,No
+2104,36,Female,Research & Development,Manufacturing Director,4,Single,10,1,17,127,3,1,3,No,24,7,1,4,Yes
+2105,44,Male,Sales,Sales Executive,4,Married,16,2,19,68,1,2,4,No,4,9,4,4,No
+2106,29,Female,Sales,Sales Executive,1,Single,0,1,5,193,4,4,2,Yes,1,4,2,4,No
+2107,54,Male,Research & Development,Manager,3,Married,1,0,1,98,1,3,3,Yes,9,1,4,3,No
+2108,24,Male,Research & Development,Research Scientist,3,Single,6,5,6,92,2,4,2,No,25,0,5,3,No
+2109,40,Female,Research & Development,Manufacturing Director,5,Divorced,5,4,23,100,4,1,1,Yes,14,8,2,3,No
+2110,34,Male,Research & Development,Manufacturing Director,2,Married,9,8,14,80,3,3,2,No,26,2,4,3,No
+2111,23,Female,Sales,Manager,5,Married,1,0,4,145,4,3,3,No,21,4,0,3,No
+2112,32,Female,Research & Development,Manufacturing Director,5,Married,12,7,12,114,3,1,4,No,28,9,1,3,Yes
+2113,57,Male,Sales,Sales Representative,3,Single,16,11,33,89,2,3,2,No,21,8,2,3,Yes
+2114,47,Female,Research & Development,Healthcare Representative,1,Single,17,10,18,198,2,3,1,No,6,1,2,3,No
+2115,33,Male,Research & Development,Laboratory Technician,2,Single,11,7,16,134,2,2,2,Yes,14,4,1,3,No
+2116,33,Male,Research & Development,Research Scientist,5,Married,13,0,15,80,1,2,2,Yes,8,8,5,3,No
+2117,46,Male,Sales,Manager,3,Married,18,4,28,172,3,1,1,No,7,4,6,3,No
+2118,27,Male,Research & Development,Healthcare Representative,5,Married,6,6,10,20,1,4,3,Yes,27,4,2,3,No
+2119,28,Male,Research & Development,Manufacturing Director,2,Married,1,0,1,106,1,2,3,No,14,9,1,3,Yes
+2120,36,Male,Research & Development,Healthcare Representative,2,Married,9,0,14,44,3,3,2,No,17,6,6,3,No
+2121,34,Female,Sales,Sales Representative,3,Single,10,4,15,39,4,4,1,No,27,5,5,3,No
+2122,42,Female,Sales,Sales Representative,2,Single,10,10,25,125,1,2,2,No,16,9,5,4,No
+2123,33,Male,Research & Development,Manufacturing Director,3,Married,15,11,16,152,4,4,1,Yes,23,4,4,3,No
+2124,40,Female,Research & Development,Manager,5,Divorced,0,0,11,109,1,4,1,No,4,3,5,3,Yes
+2125,59,Male,Human Resources,Manager,4,Married,36,6,39,191,2,2,3,Yes,13,2,5,3,No
+2126,48,Male,Research & Development,Manager,2,Single,18,10,21,91,1,4,1,No,17,6,4,3,No
+2127,25,Male,Research & Development,Laboratory Technician,3,Married,7,5,8,176,3,4,1,Yes,15,6,0,3,No
+2128,34,Female,Sales,Sales Representative,4,Divorced,13,13,16,191,4,1,1,No,6,7,2,3,No
+2129,22,Male,Research & Development,Manager,3,Single,3,3,4,130,3,4,4,No,14,7,2,3,No
+2130,19,Male,Sales,Sales Executive,5,Single,1,1,2,122,1,3,3,No,28,5,1,3,Yes
+2131,43,Female,Sales,Manager,5,Married,12,10,15,190,3,4,3,Yes,21,4,0,3,No
+2132,56,Female,Human Resources,Manager,2,Divorced,2,0,38,177,3,1,3,Yes,26,7,4,4,Yes
+2133,54,Female,Research & Development,Manufacturing Director,2,Single,6,0,21,161,1,2,1,No,16,5,5,3,No
+2134,55,Male,Research & Development,Research Scientist,2,Single,25,23,27,184,3,1,1,No,24,1,5,3,Yes
+2135,54,Female,Human Resources,Manager,5,Married,10,4,29,117,1,1,4,No,5,5,5,3,No
+2136,56,Male,Human Resources,Manager,4,Single,32,4,37,122,4,4,3,No,21,6,0,3,No
+2137,28,Female,Human Resources,Manager,5,Married,9,2,11,54,3,3,2,Yes,20,3,3,3,No
+2138,18,Male,Research & Development,Healthcare Representative,2,Divorced,0,1,1,197,2,1,2,No,7,8,1,4,Yes
+2139,55,Male,Research & Development,Healthcare Representative,3,Divorced,34,33,35,41,4,3,2,No,10,6,1,3,No
+2140,42,Male,Research & Development,Manager,2,Divorced,10,4,18,135,2,4,2,No,24,9,1,3,No
+2141,58,Female,Research & Development,Manager,1,Single,15,13,39,60,2,3,4,No,15,6,3,3,No
+2142,47,Female,Sales,Sales Executive,1,Married,17,4,20,83,2,4,1,No,19,3,5,4,Yes
+2143,24,Female,Research & Development,Healthcare Representative,3,Single,0,0,7,138,4,2,1,Yes,13,4,3,3,Yes
+2144,51,Female,Research & Development,Manager,5,Divorced,21,3,23,138,3,3,4,No,18,2,2,3,No
+2145,22,Female,Research & Development,Manufacturing Director,3,Married,4,0,5,90,3,4,3,No,15,7,6,4,No
+2146,47,Male,Human Resources,Human Resources,5,Married,15,14,21,193,4,4,1,No,3,9,3,3,No
+2147,20,Female,Human Resources,Manager,3,Single,0,0,2,46,2,3,1,No,16,6,1,3,No
+2148,33,Male,Research & Development,Research Scientist,5,Married,7,1,12,173,4,1,1,Yes,10,2,0,3,No
+2149,44,Male,Research & Development,Laboratory Technician,2,Single,10,3,15,56,2,1,1,Yes,2,3,3,3,Yes
+2150,37,Female,Research & Development,Laboratory Technician,3,Married,17,15,20,30,4,1,1,Yes,8,5,2,3,Yes
+2151,25,Female,Sales,Sales Representative,2,Divorced,4,2,8,52,2,4,1,No,29,2,0,3,No
+2152,51,Male,Research & Development,Manufacturing Director,5,Married,20,3,34,162,4,2,1,No,9,0,2,3,No
+2153,60,Female,Sales,Sales Representative,3,Married,2,1,13,65,1,3,1,No,3,1,6,3,No
+2154,19,Female,Sales,Sales Representative,3,Single,0,0,2,192,4,3,1,No,10,4,0,3,Yes
+2155,41,Female,Research & Development,Manufacturing Director,3,Divorced,19,16,24,102,2,4,3,No,22,7,3,3,No
+2156,18,Male,Research & Development,Research Scientist,2,Married,0,0,0,111,1,3,4,Yes,10,9,4,4,No
+2157,46,Female,Sales,Sales Executive,2,Single,0,1,24,93,4,3,2,No,1,6,5,3,No
+2158,52,Male,Sales,Manager,2,Single,34,23,35,48,1,2,1,No,6,5,6,4,No
+2159,19,Female,Research & Development,Healthcare Representative,3,Married,0,1,1,75,2,3,3,No,22,3,0,3,No
+2160,54,Female,Sales,Sales Executive,2,Single,31,21,32,181,2,2,2,No,28,5,2,3,No
+2161,48,Male,Research & Development,Manufacturing Director,2,Divorced,30,15,31,105,4,2,2,No,24,9,2,3,No
+2162,49,Female,Research & Development,Healthcare Representative,1,Married,29,14,29,190,2,1,2,No,22,9,0,3,Yes
+2163,57,Male,Research & Development,Manager,5,Divorced,33,6,38,121,3,1,1,Yes,15,5,4,3,No
+2164,30,Female,Human Resources,Human Resources,5,Single,2,2,6,30,1,3,2,No,10,1,3,3,No
+2165,27,Male,Research & Development,Manager,5,Married,2,0,2,161,4,1,4,No,23,6,1,3,No
+2166,56,Male,Sales,Sales Executive,2,Single,27,4,35,104,1,3,2,No,4,7,4,3,No
+2167,41,Female,Sales,Sales Representative,5,Single,22,16,23,112,3,1,2,No,5,8,5,3,No
+2168,23,Male,Research & Development,Healthcare Representative,1,Married,3,2,3,99,4,3,2,No,6,4,4,4,No
+2169,26,Male,Research & Development,Research Scientist,4,Divorced,4,2,9,22,1,1,4,No,3,9,4,3,No
+2170,32,Female,Research & Development,Laboratory Technician,4,Married,2,0,8,51,3,4,2,No,18,7,0,3,No
+2171,33,Female,Sales,Manager,3,Single,2,1,9,89,4,3,4,No,12,3,6,3,No
+2172,22,Female,Sales,Sales Executive,5,Divorced,0,0,0,47,4,3,3,No,11,7,1,4,No
+2173,51,Male,Sales,Sales Representative,1,Married,15,8,26,85,2,4,1,No,9,5,3,3,Yes
+2174,30,Male,Sales,Sales Representative,5,Married,3,3,3,42,3,4,2,No,5,5,4,3,No
+2175,59,Male,Research & Development,Healthcare Representative,5,Single,5,1,23,196,4,4,2,No,9,9,2,4,No
+2176,56,Male,Research & Development,Manufacturing Director,4,Married,11,5,16,64,3,1,1,No,1,7,5,3,No
+2177,34,Male,Research & Development,Manufacturing Director,4,Single,15,0,16,60,2,3,3,No,25,1,6,3,No
+2178,28,Male,Research & Development,Healthcare Representative,1,Married,9,1,9,179,1,1,3,Yes,12,2,2,3,No
+2179,47,Female,Human Resources,Human Resources,3,Married,26,2,28,194,2,1,1,Yes,25,6,1,4,Yes
+2180,28,Female,Research & Development,Laboratory Technician,4,Divorced,6,6,7,197,4,4,1,No,16,5,3,4,No
+2181,31,Male,Sales,Manager,3,Single,8,3,11,31,4,1,4,No,29,4,5,3,No
+2182,20,Female,Sales,Manager,2,Married,2,2,2,43,1,1,4,Yes,4,9,3,4,Yes
+2183,52,Male,Sales,Sales Executive,5,Married,20,5,30,125,1,1,3,No,25,1,3,3,Yes
+2184,59,Female,Research & Development,Research Scientist,5,Married,36,9,42,42,4,3,3,Yes,25,4,2,4,No
+2185,55,Male,Human Resources,Manager,4,Married,13,8,16,71,4,2,2,No,26,1,6,3,No
+2186,29,Male,Human Resources,Human Resources,4,Married,9,1,11,133,4,4,2,No,21,6,2,3,No
+2187,22,Female,Sales,Sales Executive,5,Single,3,1,5,139,2,3,4,No,12,6,3,3,No
+2188,28,Male,Sales,Manager,3,Single,3,0,9,142,2,4,3,No,9,9,6,3,Yes
+2189,58,Female,Research & Development,Manager,2,Married,0,0,40,127,3,2,4,No,12,4,1,3,No
+2190,43,Female,Research & Development,Research Scientist,5,Married,16,13,19,107,2,1,3,Yes,28,4,1,3,No
+2191,20,Male,Research & Development,Manager,1,Married,0,1,1,148,1,2,1,No,11,0,1,3,Yes
+2192,34,Female,Research & Development,Laboratory Technician,5,Divorced,13,7,14,54,3,4,4,No,3,6,2,3,No
+2193,58,Female,Sales,Sales Representative,5,Married,26,1,41,143,4,4,4,No,5,1,6,3,No
+2194,42,Female,Sales,Sales Representative,2,Married,13,1,21,143,2,4,4,No,19,4,1,3,No
+2195,18,Female,Research & Development,Healthcare Representative,5,Married,0,0,0,77,3,2,1,No,29,7,3,3,No
+2196,23,Male,Research & Development,Healthcare Representative,1,Married,3,2,6,38,2,4,3,No,28,7,5,3,Yes
+2197,52,Male,Research & Development,Laboratory Technician,3,Married,5,0,6,187,3,3,3,No,18,6,3,3,Yes
+2198,41,Male,Research & Development,Laboratory Technician,5,Divorced,3,1,20,192,2,2,3,Yes,25,4,4,3,No
+2199,26,Male,Research & Development,Healthcare Representative,4,Single,4,0,9,164,4,3,4,No,29,5,6,3,Yes
+2200,52,Male,Research & Development,Manager,2,Married,31,16,31,189,2,4,1,No,28,1,2,3,Yes
+2201,25,Male,Sales,Manager,2,Married,5,4,5,32,2,2,1,Yes,2,5,0,3,No
+2202,60,Male,Sales,Manager,4,Married,14,6,41,144,4,1,2,No,15,6,4,3,Yes
+2203,37,Male,Sales,Sales Executive,2,Divorced,19,0,19,57,3,2,2,No,3,4,1,3,No
+2204,55,Female,Research & Development,Laboratory Technician,4,Married,25,16,28,153,2,3,3,No,13,8,6,3,No
+2205,60,Male,Human Resources,Human Resources,3,Single,5,4,34,108,1,2,3,No,4,5,3,3,No
+2206,48,Male,Research & Development,Healthcare Representative,5,Single,10,6,13,162,3,4,4,No,15,0,5,3,No
+2207,20,Male,Research & Development,Manufacturing Director,2,Single,0,0,0,161,3,2,2,No,5,9,2,3,No
+2208,54,Female,Research & Development,Manager,5,Divorced,30,15,37,106,4,2,2,No,25,4,0,3,No
+2209,57,Male,Sales,Sales Representative,5,Married,31,3,32,23,4,2,2,Yes,14,3,1,3,No
+2210,30,Male,Human Resources,Human Resources,5,Divorced,3,2,10,80,4,1,2,No,3,6,5,3,No
+2211,33,Male,Human Resources,Human Resources,2,Married,12,1,12,158,4,1,3,No,27,6,5,3,Yes
+2212,58,Female,Research & Development,Laboratory Technician,3,Divorced,27,15,32,182,3,4,4,Yes,26,1,4,3,Yes
+2213,47,Male,Research & Development,Research Scientist,3,Divorced,22,14,27,67,1,3,3,No,22,0,3,3,No
+2214,33,Male,Research & Development,Healthcare Representative,3,Divorced,3,1,10,139,3,3,4,Yes,6,1,0,3,No
+2215,53,Female,Sales,Sales Representative,2,Married,25,9,32,119,1,1,1,Yes,5,5,1,3,No
+2216,47,Male,Sales,Manager,1,Divorced,12,6,20,41,4,2,2,No,28,8,3,3,No
+2217,19,Female,Sales,Manager,3,Married,0,1,2,89,1,1,4,Yes,7,8,2,4,Yes
+2218,25,Male,Research & Development,Research Scientist,1,Single,3,2,7,134,4,3,2,Yes,12,8,6,3,No
+2219,40,Female,Sales,Manager,1,Divorced,10,3,13,92,3,4,4,Yes,16,8,6,3,Yes
+2220,38,Female,Research & Development,Manager,4,Single,1,1,16,82,1,3,1,No,22,8,4,3,No
+2221,23,Male,Research & Development,Manager,4,Married,1,0,2,82,1,1,4,No,28,3,3,3,No
+2222,21,Male,Research & Development,Healthcare Representative,5,Married,0,1,2,166,4,1,2,No,23,3,2,3,No
+2223,43,Female,Human Resources,Manager,1,Single,21,4,21,112,1,1,3,No,16,7,1,4,Yes
+2224,33,Male,Sales,Sales Executive,3,Divorced,1,1,3,61,3,1,1,Yes,23,9,5,3,No
+2225,23,Male,Research & Development,Healthcare Representative,2,Single,5,1,5,116,3,1,3,No,5,9,2,3,No
+2226,28,Male,Research & Development,Research Scientist,5,Divorced,7,3,11,115,3,1,1,Yes,14,6,5,3,No
+2227,54,Male,Research & Development,Manager,5,Married,27,17,29,70,3,4,1,No,13,1,0,3,No
+2228,59,Male,Research & Development,Research Scientist,5,Married,26,10,32,194,1,2,3,Yes,29,6,6,3,Yes
+2229,38,Female,Research & Development,Laboratory Technician,4,Single,17,13,20,108,2,2,4,Yes,21,7,4,3,No
+2230,21,Female,Research & Development,Manager,3,Single,3,0,4,51,4,2,3,No,29,6,3,4,No
+2231,30,Male,Sales,Manager,2,Single,11,2,13,186,2,3,1,No,7,9,4,4,No
+2232,44,Male,Research & Development,Healthcare Representative,5,Single,7,1,26,72,1,4,3,No,19,6,4,3,No
+2233,50,Female,Human Resources,Human Resources,1,Single,24,4,27,116,1,4,4,No,20,5,0,3,No
+2234,18,Male,Research & Development,Healthcare Representative,4,Married,0,0,0,104,2,3,2,No,26,5,3,3,No
+2235,40,Male,Sales,Sales Representative,3,Single,21,15,21,188,3,2,3,Yes,16,4,4,4,No
+2236,32,Male,Research & Development,Research Scientist,4,Single,0,0,9,172,2,3,4,No,24,0,2,3,Yes
+2237,47,Female,Sales,Manager,5,Married,21,13,23,198,2,3,1,No,4,2,0,3,No
+2238,49,Female,Sales,Sales Executive,3,Divorced,3,1,9,75,1,2,3,Yes,27,1,1,3,Yes
+2239,20,Male,Sales,Sales Executive,3,Married,0,0,0,68,1,1,2,No,6,4,1,3,No
+2240,48,Female,Research & Development,Healthcare Representative,3,Married,24,0,28,38,4,2,1,No,29,7,5,4,Yes
+2241,36,Female,Human Resources,Manager,4,Single,11,7,14,190,4,3,1,No,27,4,4,3,No
+2242,55,Female,Research & Development,Laboratory Technician,3,Married,0,0,26,24,2,4,1,No,21,1,4,4,Yes
+2243,58,Female,Human Resources,Manager,1,Single,40,34,40,35,1,3,4,Yes,3,1,3,4,No
+2244,20,Male,Research & Development,Manager,3,Married,2,2,3,151,3,4,3,No,5,9,6,3,No
+2245,28,Male,Research & Development,Healthcare Representative,1,Married,3,2,8,104,2,2,1,Yes,23,4,2,3,No
+2246,50,Male,Research & Development,Manager,3,Single,4,3,19,153,2,3,2,No,29,9,3,3,No
+2247,36,Female,Sales,Sales Representative,5,Married,12,10,14,89,3,3,2,No,20,7,4,3,No
+2248,47,Female,Research & Development,Research Scientist,5,Divorced,19,9,22,158,2,1,3,Yes,10,5,3,4,No
+2249,48,Male,Research & Development,Healthcare Representative,3,Single,6,6,27,174,2,1,1,No,17,0,2,3,No
+2250,33,Female,Research & Development,Healthcare Representative,2,Single,10,3,12,52,2,3,4,No,13,1,5,3,No
+2251,30,Female,Research & Development,Healthcare Representative,5,Divorced,1,1,11,51,4,4,2,No,24,1,0,4,No
+2252,49,Male,Sales,Sales Representative,2,Single,30,19,30,74,2,2,1,Yes,13,0,2,3,No
+2253,43,Female,Research & Development,Research Scientist,1,Divorced,18,2,22,51,2,1,3,No,1,0,2,4,No
+2254,19,Male,Research & Development,Research Scientist,1,Divorced,0,0,2,49,2,3,3,No,4,5,3,3,No
+2255,22,Male,Research & Development,Manufacturing Director,1,Married,0,0,2,61,1,2,3,No,18,7,2,3,No
+2256,51,Female,Research & Development,Laboratory Technician,1,Single,6,5,20,80,1,3,4,No,8,6,6,3,No
+2257,18,Female,Sales,Sales Representative,4,Married,0,1,0,146,1,4,1,No,13,4,3,3,No
+2258,48,Female,Research & Development,Research Scientist,2,Single,12,6,25,167,1,4,2,Yes,21,0,1,4,No
+2259,20,Male,Sales,Manager,4,Married,1,0,1,190,2,2,4,No,7,0,4,3,No
+2260,44,Male,Research & Development,Manufacturing Director,3,Divorced,9,1,17,97,4,4,1,Yes,12,3,2,3,No
+2261,25,Male,Research & Development,Manufacturing Director,1,Single,3,1,6,97,4,1,3,No,9,2,0,3,Yes
+2262,48,Male,Research & Development,Research Scientist,3,Divorced,0,1,9,27,3,2,4,Yes,2,8,5,4,Yes
+2263,55,Male,Sales,Sales Representative,3,Divorced,28,24,36,183,2,1,2,No,26,8,0,3,Yes
+2264,51,Female,Sales,Sales Representative,2,Divorced,10,5,11,162,3,3,2,No,9,4,3,3,No
+2265,48,Female,Research & Development,Healthcare Representative,5,Married,24,0,30,148,1,1,2,No,5,2,6,3,No
+2266,55,Male,Research & Development,Healthcare Representative,3,Single,26,11,31,183,3,3,2,No,13,8,5,3,No
+2267,19,Male,Sales,Sales Representative,4,Married,0,1,2,51,3,3,2,Yes,9,8,4,3,No
+2268,56,Female,Sales,Sales Executive,4,Single,10,6,30,98,3,3,3,Yes,22,0,4,3,No
+2269,58,Female,Research & Development,Healthcare Representative,5,Single,16,10,23,47,3,1,4,No,4,3,0,3,No
+2270,26,Female,Sales,Sales Executive,1,Divorced,0,1,8,37,1,1,2,Yes,25,8,6,3,No
+2271,35,Female,Research & Development,Manufacturing Director,1,Married,11,9,17,80,4,1,2,No,21,5,0,3,No
+2272,27,Female,Research & Development,Manufacturing Director,3,Single,5,4,9,98,3,3,2,No,22,0,3,3,No
+2273,52,Male,Research & Development,Manufacturing Director,1,Divorced,19,10,35,93,1,2,2,No,16,1,5,3,No
+2274,32,Male,Research & Development,Manager,1,Single,5,1,9,47,3,4,2,No,17,1,2,3,No
+2275,46,Male,Sales,Sales Representative,4,Married,17,0,26,132,4,4,3,No,4,0,4,3,No
+2276,38,Female,Research & Development,Research Scientist,3,Single,2,1,11,87,3,2,2,No,26,7,5,3,No
+2277,18,Male,Sales,Sales Representative,1,Single,0,0,1,108,2,2,4,Yes,28,3,2,3,No
+2278,49,Male,Research & Development,Research Scientist,1,Married,20,4,22,48,2,2,4,Yes,10,7,5,4,No
+2279,28,Female,Research & Development,Research Scientist,1,Married,1,0,9,56,1,2,3,Yes,25,8,0,3,No
+2280,42,Male,Sales,Sales Executive,2,Single,24,12,25,20,1,1,3,Yes,29,3,1,3,No
+2281,20,Female,Human Resources,Human Resources,3,Married,0,0,0,87,1,1,4,No,16,6,5,3,No
+2282,26,Female,Research & Development,Healthcare Representative,2,Single,2,1,3,61,1,3,4,No,22,9,0,3,No
+2283,27,Female,Research & Development,Manager,5,Single,3,1,7,125,1,1,3,No,3,5,2,3,No
+2284,21,Male,Research & Development,Manager,1,Divorced,3,0,4,69,2,1,1,Yes,3,0,4,3,No
+2285,35,Female,Research & Development,Laboratory Technician,5,Single,11,5,13,153,1,3,4,No,29,0,6,3,No
+2286,34,Male,Research & Development,Laboratory Technician,5,Single,6,5,7,106,1,2,3,No,11,5,1,3,No
+2287,49,Male,Sales,Manager,3,Divorced,23,18,32,168,4,1,3,No,22,6,1,3,Yes
+2288,27,Male,Research & Development,Research Scientist,3,Single,0,1,4,168,1,2,4,No,5,5,1,3,Yes
+2289,52,Male,Research & Development,Manager,2,Married,8,5,24,191,4,1,4,No,23,5,0,3,Yes
+2290,59,Male,Research & Development,Research Scientist,3,Divorced,35,4,41,91,3,2,3,No,23,8,5,3,No
+2291,31,Female,Research & Development,Research Scientist,3,Single,1,0,10,160,2,4,1,No,7,7,6,3,No
+2292,24,Male,Research & Development,Manager,1,Single,6,3,7,65,1,2,3,No,1,2,5,3,No
+2293,20,Male,Research & Development,Manufacturing Director,4,Married,0,0,0,93,4,2,3,No,27,2,5,3,No
+2294,44,Male,Sales,Manager,3,Married,24,11,24,177,4,4,3,No,7,5,6,3,No
+2295,41,Female,Research & Development,Manufacturing Director,3,Married,11,9,21,119,1,3,3,Yes,19,5,1,3,Yes
+2296,49,Female,Research & Development,Healthcare Representative,5,Divorced,13,9,14,57,2,1,3,No,18,4,6,3,No
+2297,40,Female,Human Resources,Human Resources,3,Married,4,3,23,60,3,3,3,No,24,6,5,3,No
+2298,18,Female,Research & Development,Research Scientist,4,Single,0,0,0,132,4,3,2,Yes,15,8,2,3,No
+2299,49,Female,Research & Development,Healthcare Representative,1,Divorced,17,12,32,70,1,2,4,Yes,10,9,4,3,No
+2300,48,Female,Research & Development,Manufacturing Director,1,Single,23,18,27,138,4,2,2,No,12,3,2,3,No
+2301,58,Male,Research & Development,Manager,1,Single,4,4,26,76,2,3,2,No,22,4,4,3,Yes
+2302,24,Male,Research & Development,Healthcare Representative,1,Married,6,2,6,100,1,4,2,Yes,4,9,4,3,No
+2303,20,Female,Sales,Sales Executive,1,Single,2,0,2,190,2,2,2,No,9,8,1,3,No
+2304,51,Female,Research & Development,Healthcare Representative,2,Divorced,5,4,31,24,4,4,4,Yes,23,1,6,3,No
+2305,56,Male,Research & Development,Manufacturing Director,5,Single,20,16,37,153,3,2,3,No,25,7,6,3,No
+2306,33,Male,Research & Development,Healthcare Representative,2,Single,8,8,12,41,4,1,4,Yes,15,1,2,3,No
+2307,44,Female,Sales,Sales Representative,2,Single,14,12,20,169,4,2,3,No,10,7,3,3,No
+2308,28,Male,Research & Development,Research Scientist,4,Divorced,0,1,2,148,1,3,4,No,23,3,0,3,No
+2309,26,Female,Sales,Manager,4,Married,7,7,8,113,2,3,2,No,16,6,0,3,No
+2310,47,Male,Sales,Sales Representative,5,Married,21,11,21,45,1,4,2,No,26,6,1,3,No
+2311,30,Male,Sales,Sales Executive,5,Married,8,7,10,184,1,2,4,No,17,6,4,3,Yes
+2312,22,Female,Sales,Manager,1,Divorced,0,1,5,136,4,1,1,No,12,9,4,4,No
+2313,21,Female,Human Resources,Human Resources,4,Single,3,1,3,28,3,3,2,Yes,17,9,1,3,No
+2314,28,Female,Research & Development,Manager,4,Single,9,5,10,43,2,3,4,Yes,12,4,4,3,No
+2315,51,Male,Human Resources,Human Resources,5,Married,29,5,30,97,3,3,2,No,3,3,6,3,Yes
+2316,53,Male,Research & Development,Research Scientist,3,Divorced,21,7,23,72,2,2,2,No,17,9,3,3,No
+2317,32,Male,Research & Development,Laboratory Technician,2,Married,4,3,5,87,2,1,1,No,20,3,2,4,No
+2318,40,Male,Sales,Sales Executive,5,Divorced,18,13,23,139,2,3,3,No,16,4,0,3,No
+2319,40,Female,Research & Development,Healthcare Representative,1,Single,17,10,21,21,4,4,2,Yes,29,9,2,3,No
+2320,33,Female,Research & Development,Manufacturing Director,3,Married,5,4,11,35,1,2,3,No,12,3,2,4,Yes
+2321,53,Female,Research & Development,Manufacturing Director,4,Divorced,15,10,30,190,2,3,1,Yes,25,3,5,3,Yes
+2322,60,Male,Research & Development,Research Scientist,1,Divorced,22,12,39,74,2,3,3,No,26,3,5,3,No
+2323,20,Female,Research & Development,Manager,4,Married,0,1,1,83,4,1,4,Yes,15,7,1,3,Yes
+2324,22,Male,Sales,Sales Representative,5,Divorced,2,2,2,172,4,4,3,No,25,9,3,3,No
+2325,58,Male,Sales,Manager,3,Single,7,4,13,141,4,3,1,No,4,8,0,3,No
+2326,51,Female,Sales,Sales Representative,3,Married,7,2,19,190,1,3,3,Yes,3,3,2,3,No
+2327,60,Male,Research & Development,Research Scientist,2,Married,12,7,12,118,3,2,4,No,8,7,2,3,No
+2328,20,Female,Research & Development,Healthcare Representative,5,Divorced,0,0,1,61,3,3,4,No,16,6,1,3,Yes
+2329,27,Male,Research & Development,Laboratory Technician,2,Married,2,0,9,161,2,3,1,No,16,0,3,3,No
+2330,40,Female,Human Resources,Human Resources,2,Married,11,8,12,71,2,4,2,Yes,25,6,5,3,Yes
+2331,50,Male,Sales,Sales Representative,3,Married,5,5,31,139,2,3,4,No,13,2,6,3,No
+2332,38,Male,Sales,Manager,3,Divorced,4,0,7,51,1,2,1,No,5,7,6,3,No
+2333,20,Male,Sales,Sales Representative,4,Married,1,1,1,39,2,3,4,Yes,17,2,1,3,No
+2334,48,Male,Sales,Sales Executive,3,Married,17,15,24,106,3,1,1,No,20,2,3,3,No
+2335,45,Female,Sales,Sales Representative,5,Divorced,27,27,28,24,4,2,1,No,23,4,0,3,No
+2336,26,Female,Research & Development,Healthcare Representative,4,Married,2,0,2,101,4,3,1,Yes,2,9,4,3,No
+2337,53,Female,Sales,Sales Representative,4,Married,21,10,24,152,4,3,1,Yes,13,2,0,3,Yes
+2338,45,Female,Research & Development,Manager,1,Single,22,4,25,36,1,1,1,No,14,0,2,4,Yes
+2339,40,Male,Research & Development,Manager,1,Married,12,2,20,136,2,4,4,Yes,9,7,3,4,No
+2340,49,Female,Sales,Manager,4,Married,12,8,16,74,3,1,1,No,22,5,5,4,No
+2341,58,Male,Sales,Sales Representative,5,Divorced,24,11,30,50,1,3,3,No,15,4,2,3,No
+2342,28,Male,Sales,Sales Executive,1,Married,1,0,4,153,4,2,4,No,14,9,2,4,No
+2343,45,Male,Research & Development,Manager,3,Married,25,20,28,111,4,2,4,No,13,6,6,4,No
+2344,39,Male,Research & Development,Laboratory Technician,3,Single,18,15,20,66,1,2,3,Yes,1,2,2,3,Yes
+2345,32,Male,Sales,Sales Representative,4,Single,11,9,11,66,1,4,2,Yes,3,1,6,3,No
+2346,24,Female,Sales,Sales Representative,2,Married,2,0,3,168,3,2,1,Yes,28,7,6,3,No
+2347,50,Female,Research & Development,Laboratory Technician,3,Married,7,4,12,138,4,3,1,No,7,9,3,3,Yes
+2348,46,Male,Human Resources,Manager,3,Married,26,19,28,158,1,1,2,No,11,3,3,3,No
+2349,34,Male,Sales,Manager,5,Divorced,3,2,17,148,4,2,2,Yes,8,6,1,3,No
+2350,60,Male,Research & Development,Laboratory Technician,1,Married,34,7,42,58,1,3,2,Yes,11,6,0,3,No
+2351,18,Female,Sales,Sales Executive,1,Single,0,0,1,53,3,1,2,No,5,8,0,4,Yes
+2352,20,Male,Research & Development,Manufacturing Director,2,Married,2,1,3,189,1,3,3,No,22,0,6,3,No
+2353,24,Male,Research & Development,Healthcare Representative,4,Married,4,0,4,117,2,1,3,No,15,0,5,3,Yes
+2354,29,Male,Research & Development,Laboratory Technician,5,Divorced,6,3,8,81,4,1,2,No,22,2,1,3,Yes
+2355,53,Male,Sales,Sales Executive,3,Single,9,6,15,75,3,4,1,Yes,5,9,0,3,No
+2356,30,Male,Sales,Manager,4,Married,11,9,12,125,4,1,2,No,27,3,4,3,No
+2357,38,Male,Sales,Manager,2,Divorced,8,0,20,88,3,4,1,No,23,8,1,3,Yes
+2358,33,Male,Research & Development,Laboratory Technician,3,Married,1,0,15,71,4,2,2,Yes,11,4,0,3,No
+2359,50,Female,Research & Development,Healthcare Representative,4,Single,25,18,27,107,4,4,1,No,11,4,0,3,No
+2360,21,Female,Sales,Manager,1,Divorced,2,2,2,67,1,1,2,No,11,1,5,3,No
+2361,42,Male,Human Resources,Human Resources,4,Single,15,6,25,66,1,1,2,Yes,15,0,6,4,No
+2362,60,Male,Research & Development,Laboratory Technician,1,Single,12,1,42,69,1,1,3,No,25,9,6,3,Yes
+2363,21,Female,Research & Development,Manufacturing Director,1,Married,2,1,2,113,3,1,3,No,29,4,1,3,No
+2364,48,Female,Sales,Sales Executive,1,Single,27,10,29,35,2,2,3,Yes,9,6,6,4,No
+2365,57,Male,Research & Development,Research Scientist,4,Married,27,27,32,64,2,4,3,No,27,3,0,3,No
+2366,47,Male,Human Resources,Manager,2,Married,28,4,29,87,1,4,1,No,8,1,0,3,No
+2367,23,Female,Research & Development,Manager,2,Single,3,0,4,54,2,1,1,Yes,29,7,5,3,No
+2368,42,Female,Sales,Manager,2,Single,7,6,15,188,2,4,1,No,7,4,6,4,No
+2369,41,Male,Research & Development,Healthcare Representative,3,Divorced,9,4,9,118,2,2,3,Yes,15,4,0,3,No
+2370,27,Male,Research & Development,Manufacturing Director,4,Single,8,0,10,193,2,3,1,Yes,3,0,4,3,No
+2371,57,Female,Research & Development,Laboratory Technician,4,Married,18,5,39,49,3,1,1,No,5,1,1,3,No
+2372,59,Female,Research & Development,Healthcare Representative,4,Married,35,10,42,50,4,3,2,No,27,3,5,3,No
+2373,60,Male,Research & Development,Manufacturing Director,3,Married,0,0,34,60,1,4,4,Yes,1,0,4,3,No
+2374,40,Male,Sales,Sales Executive,3,Single,2,1,14,171,1,3,3,No,19,0,0,3,No
+2375,26,Male,Research & Development,Manufacturing Director,3,Married,1,1,2,72,3,3,3,No,14,2,3,3,No
+2376,56,Male,Sales,Sales Representative,4,Married,1,1,29,153,1,1,2,Yes,3,7,6,3,No
+2377,49,Male,Sales,Sales Executive,1,Single,20,18,30,80,1,3,2,No,11,3,6,3,Yes
+2378,45,Male,Research & Development,Laboratory Technician,4,Married,6,5,7,122,4,3,2,No,18,7,5,3,No
+2379,43,Male,Research & Development,Laboratory Technician,1,Married,5,5,14,190,3,1,3,No,13,3,6,3,No
+2380,29,Male,Human Resources,Manager,5,Divorced,8,4,8,110,3,4,3,No,25,7,3,3,No
+2381,51,Female,Sales,Manager,5,Married,6,5,6,148,2,2,4,No,22,9,3,3,No
+2382,53,Male,Human Resources,Manager,1,Married,21,1,22,62,3,2,4,No,15,0,4,4,No
+2383,38,Male,Sales,Sales Executive,1,Single,13,2,21,177,4,3,1,Yes,28,7,4,4,No
+2384,43,Male,Sales,Sales Representative,5,Single,24,11,26,156,3,2,1,Yes,15,0,6,4,Yes
+2385,18,Male,Sales,Sales Representative,3,Married,0,0,1,115,2,2,2,No,23,1,2,3,No
+2386,51,Female,Research & Development,Laboratory Technician,2,Married,9,1,27,25,3,2,3,No,9,9,3,3,Yes
+2387,24,Male,Sales,Sales Representative,2,Married,3,1,3,25,4,3,4,No,28,6,3,4,No
+2388,50,Female,Human Resources,Human Resources,3,Single,9,8,17,89,2,1,3,No,25,4,6,4,No
+2389,21,Female,Sales,Manager,2,Married,0,1,4,160,4,1,1,No,7,6,6,3,Yes
+2390,50,Male,Sales,Sales Executive,4,Married,3,3,11,43,2,4,2,Yes,16,6,0,4,No
+2391,37,Male,Human Resources,Human Resources,1,Married,4,2,18,167,4,3,4,No,28,8,2,3,No
+2392,56,Female,Research & Development,Research Scientist,3,Single,38,8,38,50,2,4,3,No,20,8,1,4,Yes
+2393,55,Female,Research & Development,Laboratory Technician,4,Married,32,9,37,156,3,4,1,Yes,19,4,3,3,Yes
+2394,54,Male,Sales,Manager,2,Married,30,28,36,180,2,4,2,No,1,5,4,3,No
+2395,51,Female,Sales,Sales Executive,3,Married,23,14,29,151,2,4,4,No,29,1,0,3,No
+2396,32,Male,Research & Development,Manufacturing Director,5,Divorced,10,3,12,53,4,1,2,No,14,4,5,4,No
+2397,31,Female,Research & Development,Research Scientist,4,Single,1,0,10,53,1,1,4,Yes,25,9,0,3,Yes
+2398,31,Female,Research & Development,Manufacturing Director,2,Married,5,1,13,80,2,1,4,No,18,0,1,3,No
+2399,22,Female,Sales,Manager,5,Single,4,3,4,53,3,4,2,No,19,4,2,4,No
+2400,46,Male,Human Resources,Manager,2,Married,16,9,29,165,3,3,2,Yes,23,3,5,3,No
+2401,57,Female,Sales,Sales Executive,2,Married,31,24,33,58,2,3,3,No,19,1,4,3,No
+2402,20,Female,Sales,Sales Representative,1,Single,0,1,3,162,1,1,3,Yes,24,6,6,3,Yes
+2403,18,Male,Research & Development,Healthcare Representative,5,Married,0,0,0,152,4,3,3,No,4,9,6,3,Yes
+2404,50,Male,Research & Development,Research Scientist,4,Married,10,1,14,176,1,4,3,No,24,5,1,3,No
+2405,29,Male,Sales,Sales Executive,1,Married,4,0,7,110,3,3,4,Yes,7,0,6,3,No
+2406,29,Female,Sales,Sales Representative,5,Divorced,10,9,10,194,2,2,4,Yes,11,1,0,3,No
+2407,37,Female,Sales,Sales Executive,1,Divorced,17,15,19,57,2,1,4,Yes,13,6,5,3,Yes
+2408,54,Female,Human Resources,Manager,4,Married,17,1,24,197,3,4,2,No,21,9,2,3,No
+2409,18,Male,Research & Development,Healthcare Representative,5,Married,0,1,1,84,1,2,3,No,16,6,4,3,No
+2410,59,Male,Research & Development,Manager,1,Divorced,38,36,41,97,3,4,1,No,20,9,3,3,No
+2411,48,Female,Sales,Sales Representative,3,Married,15,1,31,63,2,4,2,Yes,26,2,1,3,No
+2412,23,Male,Sales,Sales Representative,2,Single,0,0,5,161,2,3,1,No,7,5,5,3,No
+2413,20,Male,Research & Development,Manufacturing Director,2,Divorced,2,0,3,126,3,3,1,No,7,4,4,3,No
+2414,34,Male,Research & Development,Manufacturing Director,4,Married,8,4,10,20,1,4,2,No,9,5,2,3,Yes
+2415,30,Male,Research & Development,Manager,4,Divorced,11,8,12,183,4,4,1,No,16,9,2,3,No
+2416,40,Female,Research & Development,Research Scientist,4,Single,9,2,9,172,1,2,3,No,17,8,4,3,No
+2417,57,Female,Sales,Sales Representative,2,Divorced,14,0,22,90,2,3,3,Yes,20,1,0,3,No
+2418,26,Male,Research & Development,Manager,1,Single,8,4,8,128,1,2,4,No,15,9,5,3,Yes
+2419,21,Female,Sales,Sales Executive,4,Single,2,2,2,45,2,3,1,No,27,2,5,3,Yes
+2420,42,Male,Human Resources,Human Resources,2,Married,13,12,22,131,2,4,2,No,12,1,5,3,No
+2421,44,Male,Research & Development,Healthcare Representative,3,Married,9,3,18,154,1,1,2,No,4,5,5,3,No
+2422,49,Female,Research & Development,Healthcare Representative,3,Single,10,3,12,117,4,3,2,No,28,7,6,4,No
+2423,33,Male,Sales,Sales Representative,4,Divorced,10,9,16,128,4,3,4,Yes,17,2,4,3,No
+2424,33,Female,Sales,Sales Representative,2,Divorced,15,10,16,81,2,2,3,No,3,0,6,4,Yes
+2425,19,Female,Research & Development,Manufacturing Director,5,Married,0,1,1,192,2,4,3,No,16,0,5,3,No
+2426,54,Female,Research & Development,Laboratory Technician,3,Divorced,32,21,33,147,4,1,3,No,27,4,5,3,No
+2427,35,Female,Research & Development,Healthcare Representative,4,Married,9,7,15,49,3,1,1,No,26,5,4,3,Yes
+2428,32,Male,Sales,Sales Representative,2,Divorced,9,7,12,53,3,4,2,No,3,9,4,3,No
+2429,55,Male,Sales,Manager,1,Divorced,36,35,38,195,4,1,2,No,7,3,0,3,No
+2430,54,Male,Research & Development,Healthcare Representative,3,Single,21,3,26,68,2,2,4,Yes,13,2,5,3,Yes
+2431,39,Female,Sales,Sales Representative,4,Married,7,5,15,41,4,2,4,Yes,27,1,6,3,No
+2432,30,Female,Sales,Sales Representative,4,Married,3,2,8,176,2,2,4,No,16,9,1,4,No
+2433,48,Female,Research & Development,Manufacturing Director,3,Married,19,5,23,176,1,3,4,No,11,2,3,3,Yes
+2434,31,Male,Sales,Manager,1,Married,11,7,14,99,2,3,1,No,2,0,0,4,No
+2435,35,Male,Sales,Sales Representative,5,Married,3,3,7,162,2,4,3,No,4,6,4,3,No
+2436,28,Male,Sales,Manager,2,Married,4,1,7,34,4,3,4,No,17,3,2,3,No
+2437,55,Male,Research & Development,Laboratory Technician,5,Divorced,0,0,25,177,1,1,1,Yes,17,6,2,4,No
+2438,27,Female,Sales,Sales Executive,2,Divorced,8,5,9,94,4,2,2,No,19,5,5,3,No
+2439,31,Male,Research & Development,Laboratory Technician,1,Single,8,0,10,169,4,2,3,Yes,15,3,4,3,Yes
+2440,60,Female,Sales,Manager,3,Divorced,17,9,42,114,2,1,1,No,7,8,4,3,No
+2441,36,Male,Sales,Manager,3,Married,14,0,19,69,1,3,3,No,7,1,1,3,No
+2442,43,Female,Sales,Sales Executive,4,Married,0,0,22,191,1,3,3,No,13,7,0,3,No
+2443,37,Male,Sales,Sales Executive,4,Divorced,1,1,5,176,1,3,3,No,25,1,2,3,Yes
+2444,33,Female,Sales,Manager,5,Married,4,3,9,164,4,2,4,No,21,1,2,3,No
+2445,24,Male,Sales,Sales Executive,2,Single,3,3,3,190,3,3,4,Yes,28,6,3,3,No
+2446,57,Male,Research & Development,Manager,1,Divorced,11,0,39,143,2,2,1,No,20,8,3,4,No
+2447,24,Male,Sales,Manager,4,Married,2,1,3,152,2,3,3,No,25,9,4,3,No
+2448,49,Male,Research & Development,Laboratory Technician,1,Single,9,9,16,143,1,1,3,No,21,7,2,3,No
+2449,20,Male,Research & Development,Manufacturing Director,4,Married,1,1,3,95,4,2,4,Yes,27,8,1,3,Yes
+2450,36,Female,Research & Development,Research Scientist,5,Divorced,18,15,19,144,1,3,1,No,11,7,3,3,No
+2451,50,Male,Research & Development,Manufacturing Director,5,Single,0,0,19,125,4,4,3,Yes,14,6,0,3,No
+2452,54,Male,Research & Development,Manager,4,Married,22,13,30,81,1,3,2,No,26,9,6,3,No
+2453,19,Male,Research & Development,Healthcare Representative,5,Single,1,0,2,143,4,1,2,No,18,2,3,4,No
+2454,47,Female,Sales,Manager,5,Single,16,5,29,147,2,4,2,No,3,3,0,3,No
+2455,28,Female,Sales,Sales Representative,5,Single,0,0,0,117,1,1,1,No,27,8,1,3,No
+2456,53,Female,Sales,Sales Representative,1,Single,4,0,13,193,3,4,4,No,18,1,2,4,No
+2457,60,Male,Sales,Manager,3,Married,36,29,40,131,1,2,4,No,12,8,0,3,No
+2458,46,Female,Sales,Sales Representative,4,Divorced,15,13,22,32,2,3,4,No,25,3,4,3,Yes
+2459,41,Female,Sales,Sales Executive,3,Married,5,3,11,99,3,1,1,No,26,8,1,3,Yes
+2460,49,Female,Human Resources,Human Resources,5,Single,3,2,18,142,2,4,4,No,27,2,6,3,Yes
+2461,38,Female,Research & Development,Research Scientist,2,Married,18,4,20,159,3,3,1,No,5,2,2,3,No
+2462,19,Male,Research & Development,Laboratory Technician,2,Single,1,1,1,34,1,2,4,No,29,0,5,3,No
+2463,40,Female,Sales,Manager,5,Single,6,5,19,94,3,1,2,No,16,4,3,3,No
+2464,31,Female,Research & Development,Manager,3,Divorced,8,0,9,113,4,4,1,Yes,5,2,0,3,No
+2465,30,Female,Research & Development,Research Scientist,1,Single,9,8,9,150,2,3,4,No,9,2,3,3,No
+2466,34,Male,Research & Development,Manufacturing Director,3,Married,6,1,8,42,1,3,3,No,10,0,0,3,No
+2467,39,Female,Sales,Sales Representative,5,Divorced,9,8,22,130,1,3,3,Yes,11,8,6,3,No
+2468,33,Male,Sales,Sales Representative,1,Married,11,4,11,93,3,1,2,Yes,6,0,4,4,No
+2469,60,Male,Sales,Manager,2,Single,29,22,38,30,3,3,2,No,16,9,4,3,No
